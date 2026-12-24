@@ -67,11 +67,12 @@ function createSlider(root, autoplayMs) {
 
 createSlider(document.querySelector('[data-slider="brands"]'), 3000);
 
-// Reviews: swipe, arrows or dots. Add or remove <article class="review"> freely, the dots follow. --------
+// Reviews: swipe, arrows or dots. Add or remove cards in src/review-cards.html freely, the dots follow. --------
 (function reviewSlider() {
   const root = document.getElementById('reviews');
+  const box = root.closest('[data-reviews]');
   const cards = [...root.querySelectorAll('.review')];
-  const dots = document.querySelector('[data-dots]');
+  const dots = box.querySelector('[data-dots]');
   let index = 0;
   let pages = 0;
   let moving = false; // true while an arrow or a dot is scrolling the row
@@ -92,7 +93,7 @@ createSlider(document.querySelector('[data-slider="brands"]'), 3000);
   function layout() {
     const visible = Math.max(1, Math.round(root.clientWidth / step()));
     const count = Math.max(1, cards.length - visible + 1);
-    root.closest('.reviews').classList.toggle('fits', count === 1);
+    box.classList.toggle('fits', count === 1);
     if (count !== pages) {
       pages = count;
       dots.replaceChildren(...Array.from({ length: pages }, (_, i) => {
@@ -123,8 +124,8 @@ createSlider(document.querySelector('[data-slider="brands"]'), 3000);
     e.preventDefault();
     go(index + (e.key === 'ArrowRight' ? 1 : -1));
   });
-  document.querySelector('[data-next]').addEventListener('click', () => go(index + 1));
-  document.querySelector('[data-prev]').addEventListener('click', () => go(index - 1));
+  box.querySelector('[data-next]').addEventListener('click', () => go(index + 1));
+  box.querySelector('[data-prev]').addEventListener('click', () => go(index - 1));
   addEventListener('resize', layout);
   layout();
 }());
@@ -149,7 +150,7 @@ modal.addEventListener('click', (e) => { if (e.target === modal || e.target.clos
 
 // Forms: front end only ------------------------------------------------------------
 // Nothing is sent anywhere. Post `new FormData(form)` to your own endpoint where marked.
-// Google calls onCaptchaReady once its script has loaded (see the script tag at the end of index.html).
+// Google calls onCaptchaReady once its script has loaded (see the script tag at the end of src/footer.html).
 let captchaId = null;
 window.onCaptchaReady = () => {
   const box = document.querySelector('[data-captcha]');
@@ -198,7 +199,7 @@ document.querySelectorAll('.js-form').forEach((form) => {
 
 // Problem cards --------------------------------------------------------------
 // Tapping a card jumps to the estimate form with the problem already written in.
-const estimateMessage = document.querySelector('.estimate textarea[name="message"]');
+const estimateMessage = document.querySelector('#estimate textarea[name="message"]');
 const issueTexts = [...document.querySelectorAll('[data-issue]')].map((card) => card.dataset.issue);
 document.querySelectorAll('[data-issue]').forEach((card) => {
   card.addEventListener('click', () => {

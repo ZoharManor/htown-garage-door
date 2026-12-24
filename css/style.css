@@ -57,7 +57,9 @@ h2{font-size:30px;line-height:34px;font-weight:700;color:var(--heading);text-tra
 .stars{display:inline-flex;color:var(--star)}
 
 /* ---------- Header ---------- */
-.top-bar{background:var(--panel);color:#fff;text-align:center;padding:12px 0;font-weight:500}
+.top-bar{background:var(--panel);color:#fff;padding:12px 0;font-weight:500}
+.top-bar .container{display:flex;justify-content:space-between;gap:20px}
+.top-bar.centered .container{justify-content:center}
 .top-bar a:hover{color:var(--star)}
 .navbar{background:#fff;padding:8px 0;position:relative;z-index:20}
 .navbar .container{display:flex;align-items:center;justify-content:space-between}
@@ -73,6 +75,8 @@ h2{font-size:30px;line-height:34px;font-weight:700;color:var(--heading);text-tra
 .menu>li>a,.dropdown-toggle{display:block;padding:10px 20px;font-weight:300}
 .menu>li>a:hover,.dropdown-toggle:hover{color:var(--blue);text-decoration:underline;text-underline-offset:6px}
 .menu .btn{margin-left:10px}
+.menu-contact{display:none}
+.menu>li>a[aria-current],.dropdown a[aria-current]{font-weight:600}
 .has-dropdown{position:relative}
 .dropdown-toggle::after{content:"";display:inline-block;margin-left:4px;vertical-align:4px;border-top:5px solid;border-left:5px solid transparent;border-right:5px solid transparent}
 .dropdown{display:none;position:absolute;top:100%;left:0;min-width:300px;background:var(--panel);z-index:30}
@@ -156,7 +160,7 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .reviews-services{display:flex;align-items:stretch;background:var(--tint)}
 .reviews{flex:0 0 var(--split);width:var(--split);padding:var(--space) 40px var(--space) var(--edge);background:var(--panel) url(../images/contour-reviews.svg) center/cover}
 .reviews-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:28px}
-.reviews h2{color:#fff;max-width:420px}
+.reviews h2{color:#fff;max-width:420px;text-wrap:balance}
 .arrows{display:flex;gap:10px}
 .arrows button{width:60px;height:44px;border:2px solid #fff;border-radius:22px;display:grid;place-items:center;transition:.15s}
 .arrows svg{width:9px;height:16px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
@@ -166,14 +170,14 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .track{display:flex;gap:var(--gap);will-change:transform}
 .track>*{flex:0 0 calc((100% - (var(--per) - 1)*var(--gap))/var(--per));min-width:0}
 /* Reviews scroll natively, so a finger or a trackpad can swipe them. Arrows and dots are in main.js. */
-.reviews .slider{--per:2;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:10px}
-.reviews .slider::-webkit-scrollbar{display:none}
+.review-slider{--per:2;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:10px}
+.review-slider::-webkit-scrollbar{display:none}
 .dots{display:flex;justify-content:center;margin:12px 0 -12px}
 .dots button{display:grid;place-items:center;width:32px;height:36px}
 .dots button::before{content:"";width:10px;height:10px;border-radius:5px;background:rgba(255,255,255,.45);transition:.2s}
 .dots button:hover::before{background:#fff}
 .dots button[aria-current]::before{width:26px;background:#fff}
-.reviews.fits .arrows,.reviews.fits .dots{display:none}
+.fits .arrows,.fits .dots,.fits .side-arrow{display:none}
 .review{scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:#f4f4f4;border-radius:10px;padding:20px}
 .review-top{display:flex;align-items:center;justify-content:space-between;height:20px;margin-bottom:15px}
 .review-top .stars{width:91px;height:16px;background:url(../images/stars.svg) left center/contain no-repeat}
@@ -248,6 +252,7 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .alert-card{flex:1;background:#fff;border-left:5px solid var(--alert);padding:28px 24px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
 .alert-card h3{font-size:24px;line-height:28.8px;font-weight:700;margin-bottom:8px}
 .alert-card p{margin-bottom:20px}
+.alert-card .btn{white-space:normal}
 
 /* ---------- Process ---------- */
 .process{padding-bottom:0}
@@ -277,6 +282,133 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .brands{padding:var(--space) 0;text-align:center}
 .brands .slider{--per:6;margin-top:var(--head)}
 .brand-slide img{width:166px;max-width:100%;height:auto;margin:0 auto}
+
+/* ---------- Inner pages: banner ---------- */
+.banner{display:flex;background:var(--panel);color:#fff}
+.banner-img{position:relative;flex:0 0 var(--split);min-height:max(304px,19vw);overflow:hidden}
+.banner-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 14%;clip-path:polygon(0 0,97.3% 0,86.3% 100%,0 100%)}
+.banner-img>img.low{object-position:0 8%}
+.banner-img::after{content:"";position:absolute;inset:0;background:var(--action);clip-path:polygon(97.2% 0,100% 0,89% 100%,86.2% 100%)}
+.customers{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:16px;padding:9px 16px 9px var(--edge);background:rgba(8,22,38,.62);font-size:19px;line-height:26px;font-weight:700;clip-path:polygon(0 0,88.7% 0,86.3% 100%,0 100%)}
+.customers img{width:163px;height:auto}
+.banner-text{flex:1;min-width:0;align-self:center;padding:32px var(--edge) 32px 24px}
+.banner h1,.contact h1{font-size:28px;line-height:32px;font-weight:700;text-transform:uppercase;text-wrap:balance}
+.banner-text>p{margin-top:10px;font-size:19px;line-height:27px}
+.banner-call{display:block;margin-top:12px;font-size:28px;line-height:36px;font-weight:800}
+.banner-call:hover{color:var(--star)}
+.banner-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:14px}
+.banner-row .btn{padding:12px 16px}
+.banner-rating{display:grid;grid-template-columns:auto auto;justify-content:start;align-items:center;gap:0 7px;font-size:14px;line-height:22px;letter-spacing:0;font-weight:500}
+.banner-rating>span:first-child{grid-column:1/-1}
+.banner-rating strong{font-size:22px;line-height:26px;font-weight:700}
+.banner-rating .stars{font-size:16px;gap:2px}
+.offers-text{position:absolute;z-index:2;inset:0 14% 0 0;display:flex;align-items:center;justify-content:center;gap:20px;padding-left:16px}
+.seal{flex:none;width:150px;height:150px}
+.seal text{font-family:Poppins,sans-serif;font-size:21px;font-weight:800;letter-spacing:1.5px;text-anchor:middle;fill:#fff}
+.seal .for{font-size:13px;letter-spacing:.5px;fill:var(--heading)}
+.offers-text p{font-size:16px;line-height:24px;text-transform:uppercase}
+.offers-text strong{display:block;font-size:46px;line-height:50px;font-weight:700;white-space:nowrap}
+
+/* ---------- Inner pages: about ---------- */
+.about{background:#f4f4f4;text-align:center}
+.about h2,.why-us h2,.coupons h2,.tech-help h2{text-wrap:balance}
+.about p{margin-top:12px}
+.about p,.why-us p,.quote-help p,.tech-card p{text-wrap:pretty}
+.about h2+p,.why-us h2+p{margin-top:16px}
+.reviews-wide h2{text-align:center;text-wrap:balance}
+.reviews-wide .review-slider{--per:4;--gap:20px}
+.reviews-frame{position:relative;margin-top:var(--head)}
+.side-arrow{position:absolute;top:50%;width:44px;height:60px;margin-top:-30px;display:grid;place-items:center}
+.side-arrow.prev{right:100%}
+.side-arrow.next{left:100%}
+.side-arrow svg{width:12px;height:21px;fill:none;stroke:var(--blue);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.side-arrow:hover svg{stroke:var(--heading);stroke-width:2.4}
+.reviews-wide:not(.dark) .dots button::before{background:#b9c6d8}
+.reviews-wide:not(.dark) .dots button:hover::before,.reviews-wide:not(.dark) .dots button[aria-current]::before{background:var(--blue)}
+.reviews-wide.dark{background:var(--panel) url(../images/contour-reviews.svg) center/cover}
+.reviews-wide.dark h2{color:#fff;text-align:left}
+.why-us{padding-bottom:var(--space);text-align:center}
+.why-us ul{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:var(--head)}
+.why-us li{padding:20px 12px;border-radius:8px;background:var(--tint);font-size:16px;line-height:21px;font-weight:600;color:var(--heading)}
+.why-us li img{width:72px;height:72px;margin:0 auto 14px}
+
+/* ---------- Inner pages: free quote ---------- */
+.quote-split{display:grid;grid-template-columns:1fr 1fr;background:var(--tint)}
+.quote-form{padding:var(--space) 40px var(--space) var(--edge);background:var(--panel) url(../images/contour-form.svg) center/cover}
+.quote-form h2{color:#fff;text-transform:none;text-wrap:balance}
+.quote-form h3{margin:16px 0;font-size:22px;line-height:28px;font-weight:700;color:#fff}
+.quote-help{align-self:center;padding:var(--space) var(--edge) var(--space) 40px;text-align:center}
+.quote-help h2{margin-bottom:16px;text-wrap:balance}
+.quote-form form,.contact-box form{display:grid;gap:15px}
+.quote-form textarea,.contact-box textarea{display:block;height:76px;resize:vertical}
+.quote-form .captcha-col,.contact-box .captcha-col{flex-direction:row;align-items:center;gap:16px}
+.quote-form .btn-submit,.contact-box .btn-submit{padding:14px}
+
+/* ---------- Inner pages: coupons ---------- */
+.coupons h2{text-align:center}
+.coupon-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:var(--head)}
+.coupon{display:flex;min-width:0;padding:5px;border:2px dashed var(--action);background:#fff}
+.coupon-img{position:relative;flex:0 0 45%;overflow:hidden}
+.coupon-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coupon-img span{position:absolute;left:0;top:0;width:78px;height:106px;padding:35px 0 0 8px;clip-path:polygon(0 0,100% 0,0 100%);background:var(--action);color:var(--action-text)}
+.coupon-img span{font-size:0}
+.coupon-img span::before{content:"SAVE!";display:block;width:60px;font-size:17px;line-height:20px;font-weight:800;text-align:center;transform:rotate(-54deg);transform-origin:50% 50%;margin:-2px 0 0 -10px}
+.coupon-text{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:32px 20px;background:var(--panel);color:#fff}
+.coupon h3{font-size:24px;line-height:28px;font-weight:700;text-transform:uppercase}
+.coupon strong{margin:6px 0 12px;font-size:46px;line-height:52px;font-weight:800;text-transform:uppercase;white-space:nowrap}
+.coupon .btn{white-space:normal;text-wrap:balance}
+.three .coupon-grid{grid-template-columns:repeat(3,1fr)}
+.three .coupon-text{padding:22px 14px}
+.three .coupon h3{font-size:18px;line-height:21px}
+.three .coupon strong{margin:4px 0 8px;font-size:32px;line-height:38px}
+.three .coupon .btn{padding:8px 12px;font-size:13px;line-height:17px}
+.coupons+.reviews-wide,.reviews-wide:not(.dark)+.brands{padding-top:0}
+
+/* ---------- Inner pages: contact ---------- */
+.contact{padding-top:48px;background:linear-gradient(rgba(12,32,54,.72),rgba(12,32,54,.45)),url(../images/banner-contact.webp) center/cover;color:#fff;text-align:center}
+.contact h1{max-width:720px;margin:0 auto;font-size:40px;line-height:50px}
+.contact .container>p{margin-top:12px;font-size:21px;line-height:28px;font-weight:500}
+.contact .banner-call{font-size:38px;line-height:48px}
+.contact-box{max-width:996px;margin:36px auto 0;padding:28px 25px;border-radius:6px 6px 0 0;background:var(--panel) url(../images/contour-form.svg) center/cover}
+.contact-box h2{margin-bottom:20px;font-size:24px;color:#fff;text-transform:none}
+.contact-box .captcha-col{justify-content:flex-start}
+
+/* ---------- Inner pages: technicians ---------- */
+.banner+.offer{background:var(--tint)}
+.banner+.offer h2{color:var(--heading)}
+.issues+.reviews-wide{margin-top:var(--space)}
+.tech-about .container{display:flex;align-items:center;gap:32px}
+.tech-text{flex:1;min-width:0}
+.tech-text h3{margin:24px 0 8px;font-size:22px;line-height:28px;font-weight:700}
+.tech-text p{margin-top:16px}
+.tech-text h3+p{margin-top:0}
+.tech-text li{position:relative;margin-top:12px;padding-left:26px}
+.tech-text li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;background:url(../images/tick.svg) center/contain no-repeat}
+.tech-card{flex:0 0 356px;padding:28px 20px;border:1px solid #9aa7b8;border-radius:12px;text-align:center}
+.tech-stars{display:flex;justify-content:center;align-items:center;gap:8px}
+.tech-stars strong{font-size:20px;color:var(--heading)}
+.tech-stars .stars{gap:2px;font-size:17px}
+.tech-card .hero-img{margin:8px auto 16px}
+.tech-card h3{margin-bottom:4px;font-size:18px;line-height:24px;font-weight:700;text-transform:uppercase;color:var(--heading)}
+.tech-card .btn{display:block;width:100%;margin-top:12px}
+.tech-help{background:var(--panel) url(../images/contour-reviews.svg) center/cover;text-align:center}
+.tech-help h2{color:#fff}
+.tech-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);margin-top:var(--head)}
+.tech-grid a{display:flex;flex-direction:column;background:var(--blue);color:#fff}
+.tech-grid img{width:100%;height:auto;aspect-ratio:352/286;object-fit:cover}
+.tech-grid strong{flex:1;display:grid;place-items:center;min-height:68px;padding:10px 14px;font-size:17px;line-height:22px;font-weight:700;text-transform:uppercase;text-wrap:balance}
+.tech-grid a:hover{background:var(--action);color:var(--action-text)}
+.tech-help .call-btn,.tech-help .call-btn i{color:#fff}
+.tech-help .call-btn img{border-radius:50%;background:#fff}
+.tech-why .container{display:grid;grid-template-columns:43% 1fr;align-items:center;gap:32px}
+.tech-why h2{margin-bottom:16px}
+.tech-why .cta-pair{gap:14px}
+.tech-why ul{display:grid;grid-template-columns:1fr 1fr;gap:56px var(--gap);padding-top:28px}
+.tech-why li{position:relative;padding:40px 20px 22px;border:1px solid #9aa7b8;border-radius:10px}
+.tech-why li img{position:absolute;left:20px;top:-29px;width:58px;height:58px;padding:11px;border:1px solid #d5dbe4;border-radius:50%;background:#fff}
+.tech-why h3{margin-bottom:6px;font-size:18px;line-height:24px;font-weight:700;color:var(--heading)}
+.tinted{background:var(--tint)}
+.tinted .faq-body p{background:#fff}
 
 /* ---------- Footer ---------- */
 footer{background:var(--footer);color:#fff;padding:56px 0 8px;border-radius:40px 40px 0 0;overflow:hidden}
@@ -319,6 +451,24 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .f-services li{white-space:normal}
   .menu>li>a,.dropdown-toggle{padding:10px 12px}
   .near-text ul{column-gap:20px}
+  .banner-text{padding-left:12px;padding-right:var(--gutter)}
+  .banner h1{font-size:25px;line-height:29px}
+  .banner-call{font-size:24px;line-height:32px}
+  .customers{font-size:17px}
+  .customers img{width:140px}
+  .offers-text strong{font-size:36px;line-height:42px}
+  .offers-text p{font-size:14px;line-height:20px}
+  .seal{width:120px;height:120px}
+  .reviews-wide .container{padding:0 44px}
+  .reviews-wide.dark .container{padding:0 var(--gutter)}
+  .reviews-wide .review-slider{--per:3}
+  .why-us ul{gap:14px}
+  .coupon h3{font-size:20px;line-height:24px}
+  .coupon strong{font-size:38px;line-height:44px}
+  .coupon .btn{padding:10px 14px;font-size:14px;line-height:19px}
+  .three .coupon-grid{grid-template-columns:1fr 1fr}
+  .three .coupon:last-child{grid-column:1/-1;width:calc(50% - var(--gap)/2);justify-self:center}
+  .tech-card{flex-basis:320px}
   footer .container{grid-template-columns:240px 1fr}
   .f-contact{grid-column:1/-1}
 }
@@ -332,6 +482,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .menu .dropdown-toggle{width:100%;text-align:left}
   .menu>li>a,.dropdown-toggle{padding-left:0;padding-right:0}
   .menu .btn{margin:12px 0 0}
+  .menu-contact{display:block}
   .dropdown{position:static}
   .hero .container{grid-template:"head" "card" "img" / 1fr}
   .hero-card{padding-bottom:24px}
@@ -359,6 +510,23 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .near-text{flex:none;width:100%}
   .alert-card{width:100%}
   .brands .slider{--per:4}
+  .banner{flex-direction:column;text-align:center}
+  .banner-img{flex:none;width:100%;min-height:0;aspect-ratio:1000/420}
+  .banner-img>img{clip-path:none}
+  .banner-img>img.low{object-position:0 25%}
+  .banner-img::after{display:none}
+  .customers{padding-left:var(--gutter);clip-path:none}
+  .offers-text{right:0}
+  .banner-text{width:100%;padding:28px var(--gutter)}
+  .banner-row{justify-content:center}
+  .banner-rating{justify-content:center}
+  .reviews-wide .review-slider{--per:2}
+  .why-us ul{grid-template-columns:repeat(3,1fr)}
+  .quote-split{grid-template-columns:1fr}
+  .quote-form,.quote-help{padding:var(--space) var(--gutter)}
+  .tech-about .container{flex-direction:column}
+  .tech-card{flex:none;width:100%;max-width:460px}
+  .tech-why .container{grid-template-columns:1fr}
   body{padding-bottom:64px}
   .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:8px var(--gutter);background:var(--footer)}
   .mobile-bar .btn{padding:10px 6px;font-size:14px}
@@ -381,11 +549,14 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 
   .hero{padding:16px 0 0;background:linear-gradient(to right,#dfdfdf,#e9e9e9)}
   .hero .container{width:auto;margin:0 var(--gutter);padding:0 8px 24px;grid-template:"img head" min(300px,68.2vw) "card card" auto / min(176px,40vw) 1fr;column-gap:0;background:linear-gradient(to right,#efefef,#ececec)}
-  .van,.van-call{display:none}
-  .hero-img{max-width:none;aspect-ratio:auto;align-self:end;justify-self:start;container-type:normal}
-  .tech{position:static;width:min(173px,39.3vw);margin-left:-6px}
+  .hero .van,.hero .van-call{display:none}
+  .hero .hero-img{max-width:none;aspect-ratio:auto;align-self:end;justify-self:start;container-type:normal}
+  .hero .tech{position:static;width:min(173px,39.3vw);margin-left:-6px}
   .hero-head{align-self:start;padding:min(79.5px,18vw) 0 0 1px}
   .hero h1{font-size:min(30.8px,7vw);line-height:1.055}
+  /* Service pages have longer headings, so the text is centred beside the photo instead of starting at a fixed height. */
+  .hero-head.long,.hero-head.longest{align-self:center;padding:min(20px,4.5vw) 0 0 1px}
+  .hero-head.longest h1{font-size:min(28px,6.36vw)}
   .hero-sub{margin-top:9.5px;font-size:min(15px,3.4vw);line-height:1.353;color:#000}
   .hero-card{padding:17px 16px 15px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
   .hero-list{margin:0;gap:8px}
@@ -420,7 +591,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .reviews h2{max-width:none}
   .arrows{justify-content:center;margin-top:16px}
   .arrows button{width:64px}
-  .reviews .slider{--per:1}
+  .review-slider,.reviews-wide .review-slider{--per:1}
   .services-list{text-align:center}
   .services-list ul{gap:24px 16px;margin-top:var(--head)}
   .services-list li{flex-direction:column;gap:8px;font-size:15px;line-height:20px}
@@ -464,6 +635,55 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .faq-body p{padding:17.5px 18px 18px}
 
   .cta h2{margin-bottom:12px}
+
+  .banner h1{font-size:21px;line-height:27px}
+  .banner-text{padding:22px var(--gutter) 24px}
+  .banner-text>p{margin-top:8px;font-size:15px;line-height:22px}
+  .banner-call{margin-top:8px;font-size:21px;line-height:30px}
+  .banner-row{flex-direction:column;gap:10px;margin-top:10px}
+  .banner-rating{display:flex;gap:8px;font-size:15px}
+  .banner-rating strong{display:none}
+  .banner-rating .stars{font-size:14px}
+  .customers{gap:10px;padding:6px var(--gutter);font-size:15px;line-height:20px}
+  .customers img{width:118px}
+  .offers-text{gap:12px;padding:0 12px}
+  .offers-text strong{font-size:min(32px,7.6vw);line-height:1.15}
+  .offers-text p{font-size:min(12px,2.75vw);line-height:18px}
+  .seal{width:min(104px,25vw);height:min(104px,25vw)}
+  .reviews-wide .container{padding:0 28px}
+  .side-arrow{width:28px}
+  .reviews-wide.dark h2{text-align:center}
+  .why-us ul{grid-template-columns:1fr 1fr;gap:16px}
+  .why-us li{padding:18px 10px;font-size:15px;line-height:20px}
+  .why-us li img{width:60px;height:60px;margin-bottom:10px}
+  .quote-form h2,.quote-form h3{text-align:center}
+  .quote-form h3{margin:12px 0 16px;font-size:18px;line-height:24px}
+  .quote-help{display:none}
+  .quote-form form,.contact-box form{gap:10px}
+  .quote-form .captcha-col,.contact-box .captcha-col{flex-direction:column;gap:12px;padding-top:6px}
+  .quote-form .btn-submit,.contact-box .btn-submit{padding:10px}
+  .coupon-grid,.three .coupon-grid{grid-template-columns:1fr}
+  .three .coupon:last-child{grid-column:auto;width:auto;justify-self:stretch}
+  .coupon-text,.three .coupon-text{padding:24px 14px}
+  .coupon h3,.three .coupon h3{font-size:17px;line-height:21px}
+  .coupon strong,.three .coupon strong{margin:4px 0 8px;font-size:29px;line-height:36px}
+  .coupon .btn,.three .coupon .btn{padding:8px;font-size:11.5px;line-height:17px;letter-spacing:0;text-wrap:balance}
+  .contact{padding-top:32px}
+  .contact h1{font-size:21px;line-height:30px}
+  .contact .container>p{margin-top:8px;font-size:16px;line-height:23px}
+  .contact .banner-call{margin-top:10px;font-size:21px;line-height:30px}
+  .contact-box{margin-top:24px;padding:22px 14px}
+  .contact-box h2{margin-bottom:14px}
+  .tech-text h2{text-align:center}
+  .tech-text h3{font-size:18px;line-height:24px}
+  .tech-card{padding:24px 16px}
+  .tech-grid{grid-template-columns:1fr 1fr}
+  .tech-grid strong{min-height:56px;padding:8px;font-size:13px;line-height:17px}
+  .tech-why .container>div{text-align:center}
+  .tech-why .container{gap:16px}
+  .tech-why ul{grid-template-columns:1fr;gap:48px}
+  .tech-why li{padding-top:36px;text-align:center}
+  .tech-why li img{left:50%;margin-left:-29px}
   .cta-btns{flex-direction:column;align-items:center;gap:12px;margin-top:24px}
   .cta .btn.bold{padding:10px 25px}
 
