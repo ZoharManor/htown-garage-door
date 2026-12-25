@@ -6,7 +6,7 @@
 // "details". Both forms work the same and send the same lead, so the business has the phone number even if no time is picked.
 //
 // The calendar lives in booking/Code.gs (Google Apps Script). Its address is BOOKING_URL in build.py. While that is
-// empty, a sample calendar kept in this browser takes its place and the popup says so.
+// empty, a sample calendar takes its place and the popup says so.
 (() => {
   const dialog = document.getElementById('appointment');
   const api = dialog.dataset.api;
@@ -17,7 +17,7 @@
 
   const state = {
     lead: null,      // { id, name, address } once the details were sent
-    days: [],        // [{ date: '2026-12-25', slots: ['open', 'booked', 'past', ...] }]
+    days: [],        // [{ date: '2026-12-25', slots: ['open', 'closed', ...] }]
     windows: [],     // ['7:00 AM - 9:00 AM', ...] in the same order as slots
     date: '',
     slot: -1,
@@ -49,16 +49,11 @@
 
   const sample = {
     hours: [[7, 9], [9, 11], [11, 13], [13, 15], [15, 17], [17, 19], [20, 22]], // same as WINDOWS in booking/Code.gs
-    key: 'htown-preview-visits',
-    saved() {
-      try { return JSON.parse(localStorage.getItem(this.key)) || []; } catch (e) { return []; }
-    },
     async slots() {
       const now = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
         timeZone: 'America/Chicago', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric',
       }).formatToParts(new Date()).map((p) => [p.type, Number(p.value)]));
       const clock = (h) => `${h % 12 || 12}:00 ${h < 12 ? 'AM' : 'PM'}`;
-      const mine = this.saved();
       return {
         ok: true,
         windows: this.hours.map(([from, to]) => `${clock(from)} - ${clock(to)}`),
@@ -67,21 +62,13 @@
           const date = day.toISOString().slice(0, 10);
           return {
             date,
-            slots: this.hours.map(([from], s) => {
-              if (i === 0 && now.hour * 60 + now.minute + 60 > from * 60) return 'past';
-              return (day.getUTCDate() * 3 + s * 5) % 7 < 2 || mine.includes(`${date}|${s}`) ? 'booked' : 'open';
-            }),
+            slots: this.hours.map(([from]) => (i === 0 && now.hour * 60 + now.minute + 60 > from * 60 ? 'closed' : 'open')),
           };
         }),
       };
     },
     async lead() { return { ok: true, id: 'preview' }; },
-    async book({ date, slot }) {
-      const day = (await this.slots()).days.find((d) => d.date === date);
-      if (!day || day.slots[slot] !== 'open') return { ok: false, error: 'taken' };
-      try { localStorage.setItem(this.key, JSON.stringify([...this.saved(), `${date}|${slot}`])); } catch (e) { /* private window */ }
-      return { ok: true };
-    },
+    async book() { return { ok: true }; },
   };
 
   const calendar = api ? live : sample;
@@ -522,6 +509,7 @@
           : `We could not send your details. Please try again or call ${phone}.`, true);
         return;
       }
+      if (api) track('generate_lead');
       Object.assign(state, { lead: { id: answer.id, name: data.name, address: data.address }, booked: null });
       form.reset();
       address.clear();
@@ -546,7 +534,7 @@
       const first = state.lead.name.split(/\s+/)[0];
       $('[data-hello]').textContent = `Thanks, ${first}. When should we come to ${state.lead.address.split(',')[0]}?`;
       loadSlots();
-      refreshTimer = setInterval(loadSlots, 45000); // someone else may take a time while this is open
+      refreshTimer = setInterval(loadSlots, 45000); // a time may close while this is open
     }
   }
 
@@ -563,6 +551,7 @@
     clearInterval(refreshTimer);
     holdPage(false); // first, so the browser can put the focus back on the button that opened the popup
     dialog.close();
+    if (state.booked) Object.assign(state, { lead: null, booked: null }); // the next visit starts from the beginning
   }
 
   function openPopup() {
@@ -572,7 +561,7 @@
       holdPage(true);
     }
     drawCaptcha($('[data-step="details"]'));
-    showStep(state.booked ? 'done' : state.lead ? 'time' : 'details');
+    showStep(state.lead ? 'time' : 'details');
     $('h2').focus({ preventScroll: true });
   }
 
@@ -610,7 +599,7 @@
     const day = state.days.find((d) => d.date === state.date);
     $('[data-slots-title]').textContent = day ? `Arrival window on ${dayText(day.date, { weekday: 'long', month: 'short', day: 'numeric' })}` : 'Arrival window';
     slotsBox.replaceChildren(...(day ? day.slots : []).map((status, i) => {
-      const note = { booked: 'Booked', past: 'Closed' }[status];
+      const note = status === 'open' ? '' : 'Closed';
       const label = choice('slot', i, status !== 'open', i === state.slot, state.windows[i] + (note ? `, ${note.toLowerCase()}` : ''));
       const text = document.createElement('span');
       text.append(piece('b', state.windows[i].replace(/ (AM|PM)/g, '\u00a0$1'))); // breaks only at the dash
@@ -639,7 +628,7 @@
     state.date = day ? day.date : '';
     if (state.slot >= 0 && day.slots[state.slot] !== 'open') {
       state.slot = -1;
-      say(bookForm, 'That time was just taken. Please pick another one.', true);
+      say(bookForm, 'That time just closed. Please pick another one.', true);
     }
     drawDays();
     drawSlots();
@@ -675,6 +664,7 @@
       answer = { ok: false };
     }
     if (answer.ok) {
+      if (api) track('visit_booked');
       state.booked = visit;
       $('[data-done-time]').replaceChildren(longDay(visit.date), document.createElement('br'), visit.time);
       $('[data-done-address]').textContent = visit.address;
@@ -684,10 +674,10 @@
       $('h2').focus({ preventScroll: true });
       return;
     }
-    if (answer.error === 'taken') {
+    if (answer.error === 'closed') {
       state.slot = -1;
       await loadSlots();
-      say(bookForm, 'Someone just booked that time. Please pick another one.', true);
+      say(bookForm, 'That time just closed. Please pick another one.', true);
       return;
     }
     say(bookForm, `We could not save the booking. Please try again or call ${phone}.`, true);

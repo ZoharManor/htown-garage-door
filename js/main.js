@@ -1,3 +1,13 @@
+// Counting (Google Analytics) --------------------------------------------------
+// Does nothing until ANALYTICS_ID is set in build.py. Never pass personal details here.
+function track(event) {
+  if (window.gtag) gtag('event', event);
+}
+document.addEventListener('click', (e) => {
+  const link = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+  if (link) track(link.protocol === 'tel:' ? 'phone_click' : 'email_click');
+});
+
 // Navigation -----------------------------------------------------------------
 const menu = document.getElementById('main-menu');
 const navToggle = document.querySelector('.nav-toggle');
@@ -65,11 +75,13 @@ function createSlider(root, autoplayMs) {
   }
 }
 
-createSlider(document.querySelector('[data-slider="brands"]'), 3000);
+const brands = document.querySelector('[data-slider="brands"]');
+if (brands) createSlider(brands, 3000); // the privacy page has no brands and no reviews
 
 // Reviews: swipe, arrows or dots. Add or remove cards in src/review-cards.html freely, the dots follow. --------
 (function reviewSlider() {
   const root = document.getElementById('reviews');
+  if (!root) return;
   const box = root.closest('[data-reviews]');
   const cards = [...root.querySelectorAll('.review')];
   const dots = box.querySelector('[data-dots]');

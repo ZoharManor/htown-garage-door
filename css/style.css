@@ -451,6 +451,11 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 .f-contact li{position:relative;padding:0 0 8px 26px}
 .f-contact li i{position:absolute;left:0;top:4px}
 .f-contact a,.f-contact span{display:block;white-space:nowrap}
+.legal .container{max-width:820px}
+.legal h1{margin-bottom:12px;font-size:32px;line-height:1.15;font-weight:700;color:var(--heading)}
+.legal h2{margin:32px 0 8px;font-size:24px;line-height:1.25}
+.legal p+p{margin-top:12px}
+.legal p a{color:var(--blue);text-decoration:underline;overflow-wrap:anywhere}
 .copyright{border-top:1px solid var(--line);margin-top:40px;padding:20px 15px 12px;text-align:center}
 
 /* ---------- Mobile bar + modal ---------- */
@@ -492,7 +497,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 .booking label:hover input:enabled+span{border-color:var(--blue)}
 .booking input:checked+span{background:var(--panel);border-color:var(--panel);color:#fff}
 .booking input:focus-visible+span{outline:3px solid var(--action);outline-offset:2px}
-/* Taken: grey and not clickable */
+/* Closed: grey and not clickable */
 .booking label:has(input:disabled){cursor:not-allowed}
 .booking input:disabled+span{background:#e7eaee;border-color:#e7eaee;color:#66707c}
 .booking .book-slots input:disabled+span b{font-weight:500;text-decoration:line-through}
