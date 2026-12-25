@@ -174,8 +174,8 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .address-menu li:hover,.address-menu li[aria-selected=true]{background:var(--tint)}
 
 /* ---------- Reviews + services ---------- */
-.reviews-services{display:flex;align-items:stretch;background:var(--tint)}
-.reviews{flex:0 0 var(--split);width:var(--split);padding:var(--space) 40px var(--space) var(--edge);background:var(--panel) url(../images/contour-reviews.svg) center/cover}
+.reviews-services{background:var(--tint)}
+.reviews{padding:var(--space) var(--edge);background:var(--panel) url(../images/contour-reviews.svg) center/cover}
 .reviews-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:28px}
 .reviews h2{color:#fff;max-width:420px;text-wrap:balance}
 .arrows{display:flex;gap:10px}
@@ -201,10 +201,18 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .review-top img{width:20px;height:20px}
 .review p{flex:1;margin-bottom:16px}
 .review h3{font-size:16px;line-height:19.2px;font-weight:600}
-.services-list{flex:1;min-width:0;padding:var(--space) var(--edge) var(--space) 40px;align-self:center}
+.services-list{padding:var(--space) var(--edge)}
 .services-list ul{display:grid;grid-template-columns:1fr 1fr;gap:24px 12px;margin-top:28px}
-.services-list li{display:flex;align-items:center;gap:10px;font-size:16px;line-height:22px;font-weight:500;color:var(--heading)}
-.services-list img{width:66px;height:66px;flex:none}
+.services-list li{display:flex;align-items:center;gap:16px;font-size:16px;line-height:22px;font-weight:500;letter-spacing:0;min-width:0;color:var(--heading)}
+.services-list img{width:76px;height:76px;flex:none}
+@media (min-width:992px){ /* desktop: three reviews, and under them all the services in one row */
+  .reviews h2{max-width:none}
+  .review-slider{--per:3}
+  .services-list{text-align:center}
+  .services-list ul{grid-template-columns:repeat(6,1fr);gap:20px;margin-top:var(--head)}
+  .services-list li{flex-direction:column;gap:14px}
+  .services-list img{width:112px;height:112px}
+}
 
 /* ---------- Professional band ---------- */
 .pro-band{background:var(--soft);border:solid #e1e7f0;border-width:1px 0;padding:48px 0}
@@ -505,10 +513,6 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .offer-bar{font-size:23px}
   .fields{flex-basis:380px}
   .near-text{flex:0 0 56%;width:56%}
-  .reviews{padding-right:24px}
-  .services-list{padding-left:24px}
-  .services-list li{gap:8px;font-size:15px;letter-spacing:0;min-width:0}
-  .services-list img{width:54px;height:54px}
   .f-services li{white-space:normal}
   .menu>li>a,.dropdown-toggle{padding:10px 12px}
   .near-text ul{column-gap:20px}
@@ -552,12 +556,8 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .fields,.estimate textarea,.captcha-col{flex:none;width:100%}
   .captcha-col{align-items:center;gap:12px}
   .form-status{flex:none}
-  .reviews-services,.why,.near .container{flex-direction:column}
-  .reviews,.why-img{flex:none;width:100%}
-  .reviews,.services-list{padding:var(--space) var(--gutter)}
-  .services-list{align-self:stretch}
-  .services-list li{gap:16px;font-size:16px}
-  .services-list img{width:76px;height:76px}
+  .why,.near .container{flex-direction:column}
+  .why-img{flex:none;width:100%}
   .pro-band .container{flex-direction:column;align-items:flex-start;gap:24px}
   .pro-title{flex:none;width:100%}
   .why{padding-top:0}

@@ -16,7 +16,7 @@
   const bookForm = $('.book-form');
 
   const state = {
-    lead: null,      // { id, name, email, address } once the details were sent
+    lead: null,      // { id, name, address } once the details were sent
     days: [],        // [{ date: '2026-12-25', slots: ['open', 'booked', 'past', ...] }]
     windows: [],     // ['7:00 AM - 9:00 AM', ...] in the same order as slots
     date: '',
@@ -520,7 +520,7 @@
         say(form, `We could not send your details. Please try again or call ${phone}.`, true);
         return;
       }
-      Object.assign(state, { lead: { id: answer.id, name: data.name, email: data.email, address: data.address }, booked: null });
+      Object.assign(state, { lead: { id: answer.id, name: data.name, address: data.address }, booked: null });
       form.reset();
       address.clear();
       if (!dialog.contains(form)) say(form, api ? 'Thank you. We have your details.' : 'Preview: nothing was sent.');
@@ -657,9 +657,7 @@
       state.booked = visit;
       $('[data-done-time]').replaceChildren(longDay(visit.date), document.createElement('br'), visit.time);
       $('[data-done-address]').textContent = visit.address;
-      const note = api ? (answer.emailed ? `We sent the details to ${state.lead.email}.` : '') : 'This is a preview, so nobody was really booked.';
-      $('[data-done-note]').textContent = note;
-      $('[data-done-note]').hidden = !note;
+      $('[data-done-note]').hidden = Boolean(api);
       state.slot = -1;
       showStep('done');
       $('h2').focus({ preventScroll: true });
