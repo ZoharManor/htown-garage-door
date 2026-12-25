@@ -1,0 +1,27 @@
+ABSHIRE RD|HANKAMER|9k 2t 3 b
+ALBRITTON GULLY RD|HANKAMER|47 o 12 4 4 1s 8 a e 26 8 4 4 c 26 4 k w 3s 8 b 6 a 5 20 1 1 6 7 8 6 1 2 1 3 1u q 2 2 2 2
+ALBRITTON RD|HANKAMER|3c 4 2o e 1 2g 84 bd 1k 3o 8 4 4 8 ll
+BARROW CEMETERY RD|HANKAMER|6o 1 5 4 25 33 k 1c 2 x 21 2k g e 6 2k 1k 1
+BARROW RD|HANKAMER|3i c q b
+C S HARMON RD|HANKAMER|4v 10 2n 5 f 24 1n 40
+CAROLINE TRL|HANKAMER|2x 5 2 1 5 4 1 5 4 5 3 7 5 1n 5 5 a h 1g 6 2 2 1 1 2e
+CHRISTENSEN RD|HANKAMER|4a 24 2 1z m 27 6 3 9 6 8 c
+FM 1663|HANKAMER|36 g 1 6 35 1f n 11 k a o 8 7 p 9n 1 de 12 2i 5q g 8 1w 8 d 1z n j 2k 2w 28 8w 64 2y z 16 e 4n k 12 3 s 2g r 4 1y 8 5 3j f 3h 1m 1o 6x u 28 qw en
+GULF COMPANY RD|HANKAMER|3g 4 7 1 k 19 c 7
+HAMILTON LATERAL RD|HANKAMER|11p
+HANKAMER LOOP|HANKAMER|4a 1d n 1x 8 d a 23 3 k 25 4 2 2 1 3 5 9 1 c 1p 7 w 1o 3 5t 14 t 11 l 4j g 6 6 5 4c 1c 1c o 32 d 1x 6 z 4k 2p s 2s 3j 1f k 38 2 2 1y 5 57 2 2 2k 1z 2u 28 1o 6 2c 25 5 i 6 6 c v 8 1a 5 9 2q 5n 4 41
+HARLOW RD|HANKAMER|2s f f 4 5 3 1 3
+HARMON RD|HANKAMER|3d 7 26 5 b c 1w 1 a b 3
+IH 10|HANKAMER|jpr 6a 4k 8 fq 1ec s 2ps y c o q2 cy q 29k
+JAVELINA TRL|HANKAMER|2t a 6 5 c
+N FM 1724|HANKAMER|3w 6k v 58 5v q x 2k 1v 35 48 g 3l
+PARKWAY DR|HANKAMER|2u 1n 14 1 t 1 t 1 t 1 3 6 1 t 1 u 14 t 1 t 1 t a 1
+PREVOST RD|HANKAMER|32 7 b 36
+RAFE RD|HANKAMER|37 5 9 2e 34
+SH 61|HANKAMER|5qn 2 8 a 1q e f 28 8b 2i u u u k 12 m u u 1 3 i 31 5y 2e 1o 1o b 1p 36 3s b 33 1r 6 9 5 1 5 1f n m a 1u 6 a h 25 2w 2a g 2s e 5 4 1q 5 1 8 7 2c j 2c q 2s 2 2 1 4 1r 2 c 9 2 1 a 18 o p 23 2m k d ag 3s 74
+SHERWOOD BLAIR RD|HANKAMER|41 26 5 28 x f 9 17 3 f e
+SPEIGHTS LOOP|HANKAMER|2w 3j 2h 5 c 1u a c 37 1z 4 1 1 6 1 g 5 6 7 1 1b b 1 6 8 3 j 10 g 7 4 6 1 5 3 e 6 8 5 11 r 2o 3 4 26 f 8 27 c 3 1 3 5
+SPEIGHTS RD|HANKAMER|3g i 4l i 8 c 1r 7 39 23 c 1 6 4 1 4 4 4 1z 1 4 2a 9 1 i 26 s u y 2 1 8 b j f 1b g 2 1 2 2g 8 8 6 6 3d 7 s 6 1 1 1 3 7 2 1 3 1 3 2 2 6 j 4 8
+WALLACE RD|HANKAMER|8v 8 n 4t 4 c 1y 6 5 57 52
+WILSON RD|HANKAMER|34 2d 4 b l 8 n 14 2 2h g k 4
+WOLF TRL|HANKAMER|39 d c
