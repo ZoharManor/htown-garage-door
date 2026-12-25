@@ -517,7 +517,9 @@
       }
       grecaptcha.reset(captchas.get(form)); // every answer works once
       if (!answer.ok) {
-        say(form, `We could not send your details. Please try again or call ${phone}.`, true);
+        say(form, answer.error === 'captcha'
+          ? `Google could not confirm the "I'm not a robot" check. Please refresh the page and try again, or call ${phone}.`
+          : `We could not send your details. Please try again or call ${phone}.`, true);
         return;
       }
       Object.assign(state, { lead: { id: answer.id, name: data.name, address: data.address }, booked: null });
@@ -548,17 +550,36 @@
     }
   }
 
+  // Not showModal(): that puts the popup above everything and blocks the rest of the page, and with it the picture puzzle
+  // Google adds to the page for visitors it is unsure about. They could never pass. So the page is held back by hand.
+  const shade = document.querySelector('[data-shade]');
+
+  function holdPage(on) {
+    shade.hidden = !on;
+    document.querySelectorAll('body > header, body > main, body > footer, body > .mobile-bar').forEach((part) => { part.inert = on; });
+  }
+
+  function closePopup() {
+    clearInterval(refreshTimer);
+    holdPage(false); // first, so the browser can put the focus back on the button that opened the popup
+    dialog.close();
+  }
+
   function openPopup() {
     if (typeof setMenu === 'function') setMenu(false);
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      dialog.show();
+      holdPage(true);
+    }
     drawCaptcha($('[data-step="details"]'));
     showStep(state.booked ? 'done' : state.lead ? 'time' : 'details');
     $('h2').focus({ preventScroll: true });
   }
 
   document.querySelectorAll('[data-open-modal]').forEach((b) => b.addEventListener('click', openPopup));
-  dialog.addEventListener('click', (e) => { if (e.target === dialog || e.target.closest('[data-close-modal]')) dialog.close(); });
-  dialog.addEventListener('close', () => clearInterval(refreshTimer));
+  dialog.addEventListener('click', (e) => { if (e.target.closest('[data-close-modal]')) closePopup(); });
+  shade.addEventListener('click', closePopup);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && dialog.open && !e.defaultPrevented) closePopup(); });
 
   // Days and times ----------------------------------------------------------------------
   const daysBox = $('[data-days]');

@@ -25,7 +25,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 <link rel="preload" as="image" href="images/htown-technician.webp" type="image/webp">
 <link rel="preload" as="image" href="images/hero-house.webp" type="image/webp" media="(max-width:767px)">
-<link href="css/style.css?v=a1c73ccd" rel="stylesheet">
+<link href="css/style.css?v=fae6335f" rel="stylesheet">
 </head>
 <body>
 
@@ -404,7 +404,8 @@
 
 <!-- Booking popup: details, then day + time + address. All of its behaviour is in js/booking.js.
      data-api is the address of the booking calendar (BOOKING_URL in build.py). While it is empty the popup shows a sample calendar. -->
-<dialog class="modal booking" id="appointment" aria-labelledby="appointment-title" data-api="https://script.google.com/macros/s/AKfycbys2U4GjqeJxnD3tTf__lbkd4cEudSET0pQEP9PFLXNiBFOmeOU2R3Q05XfsqJBhoggqA/exec">
+<div class="modal-shade" data-shade hidden></div>
+<dialog class="modal booking" id="appointment" aria-modal="true" aria-labelledby="appointment-title" data-api="https://script.google.com/macros/s/AKfycbys2U4GjqeJxnD3tTf__lbkd4cEudSET0pQEP9PFLXNiBFOmeOU2R3Q05XfsqJBhoggqA/exec">
   <button type="button" class="modal-close" aria-label="Close" data-close-modal>&times;</button>
   <h2 id="appointment-title" tabindex="-1">Book Your Visit</h2>
   <ol class="book-steps" data-steps>
@@ -456,7 +457,7 @@
 </dialog>
 
 <script src="js/main.js?v=06211e3f"></script>
-<script src="js/booking.js?v=6dc90555"></script>
+<script src="js/booking.js?v=7b146d4e"></script>
 <script src="https://www.google.com/recaptcha/api.js?onload=onCaptchaReady&amp;render=explicit&amp;hl=en" async defer></script>
 </body>
 </html>

@@ -455,8 +455,9 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 
 /* ---------- Mobile bar + modal ---------- */
 .mobile-bar{display:none}
-.modal{width:min(480px,calc(100vw - 32px));border:0;border-radius:8px;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.modal::backdrop{background:rgba(0,20,45,.65)}
+.modal{position:fixed;inset:0;z-index:60;margin:auto;height:fit-content;width:min(480px,calc(100vw - 32px));border:0;border-radius:8px;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.modal-shade{position:fixed;inset:0;z-index:50;background:rgba(0,20,45,.65)}
+.modal-shade[hidden]{display:none}
 .modal h2{font-size:22px;line-height:28px;padding-right:32px;margin-bottom:18px}
 .modal form{display:grid;gap:12px}
 .modal input,.modal textarea{border:1px solid #c5ccd6}
