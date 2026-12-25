@@ -143,60 +143,6 @@ faqItems.forEach((item) => {
   });
 });
 
-// Appointment popup --------------------------------------------------------------
-const modal = document.getElementById('appointment');
-document.querySelectorAll('[data-open-modal]').forEach((b) => b.addEventListener('click', () => { setMenu(false); modal.showModal(); }));
-modal.addEventListener('click', (e) => { if (e.target === modal || e.target.closest('[data-close-modal]')) modal.close(); });
-
-// Forms: front end only ------------------------------------------------------------
-// Nothing is sent anywhere. Post `new FormData(form)` to your own endpoint where marked.
-// Google calls onCaptchaReady once its script has loaded (see the script tag at the end of src/footer.html).
-let captchaId = null;
-window.onCaptchaReady = () => {
-  const box = document.querySelector('[data-captcha]');
-  // Google's test key prints a red notice. Hide it only here and on the client preview: on the real domain it must
-  // stay visible, because it means the form has no spam protection until the site's own key is in place.
-  const testKey = box.dataset.sitekey.startsWith('6LeIxAcTAAAAAJcZ');
-  const local = ['localhost', '127.0.0.1', 'zoharmanor.github.io'].includes(location.hostname);
-  box.parentElement.classList.toggle('local-test', testKey && local);
-  captchaId = grecaptcha.render(box, {
-    sitekey: box.dataset.sitekey,
-    callback: () => { box.closest('form').querySelector('.form-status').hidden = true; },
-  });
-};
-// Empty string = good to go. Only the server can really verify the answer, this just guides the visitor.
-function captchaProblem(form) {
-  if (!form.querySelector('[data-captcha]')) return '';
-  if (captchaId === null) return 'The "I\'m not a robot" check did not load. Please refresh the page or call (346)281-8161.';
-  return grecaptcha.getResponse(captchaId) ? '' : 'Please tick "I\'m not a robot".';
-}
-
-document.querySelectorAll('.js-form').forEach((form) => {
-  const status = form.querySelector('.form-status');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const fields = [...form.querySelectorAll('input[required]')];
-    const invalid = fields.filter((f) => !f.checkValidity());
-    fields.forEach((f) => f.setAttribute('aria-invalid', invalid.includes(f)));
-    status.hidden = false;
-    status.classList.toggle('error', invalid.length > 0);
-    if (invalid.length) {
-      status.textContent = 'Please check the highlighted fields.';
-      invalid[0].focus();
-      return;
-    }
-    const problem = captchaProblem(form);
-    if (problem) {
-      status.classList.add('error');
-      status.textContent = problem;
-      return;
-    }
-    // TODO: send the form data here. The reCAPTCHA answer travels with it as "g-recaptcha-response";
-    // the receiving service must verify it with the secret key. Call grecaptcha.reset(captchaId) after sending.
-    status.textContent = 'Demo only: this form is not connected yet, so nothing was sent.';
-  });
-});
-
 // Problem cards --------------------------------------------------------------
 // Tapping a card jumps to the estimate form with the problem already written in.
 const estimateMessage = document.querySelector('#estimate textarea[name="message"]');

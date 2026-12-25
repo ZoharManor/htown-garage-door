@@ -25,7 +25,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 <link rel="preload" as="image" href="images/htown-technician.webp" type="image/webp">
 <link rel="preload" as="image" href="images/hero-house.webp" type="image/webp" media="(max-width:767px)">
-<link href="css/style.css?v=020f12e5" rel="stylesheet">
+<link href="css/style.css?v=d07e1911" rel="stylesheet">
 </head>
 <body>
 
@@ -128,15 +128,14 @@
     <h2>Your New Garage Door Installation Estimate Is Free</h2>
     <form class="js-form" novalidate>
       <div class="fields">
-        <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" required>
-        <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" required>
-        <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" required>
-        <input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" required>
+        <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required>
+        <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required>
+        <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required>
+        <input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required>
       </div>
-      <textarea name="message" placeholder="What is the door doing?" aria-label="Your message"></textarea>
+      <textarea name="message" placeholder="What is the door doing?" aria-label="Your message" maxlength="1500"></textarea>
       <div class="captcha-col">
-        <!-- Google reCAPTCHA v2. This is Google's public TEST key: it lets everyone through and shows a red notice.
-             Before going live, put the site's own key (google.com/recaptcha/admin, type "v2 checkbox") in data-sitekey. -->
+        <!-- Google reCAPTCHA v2. The key is CAPTCHA_KEY in build.py. -->
         <div class="captcha"><div data-captcha data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div></div>
         <button type="submit" class="btn btn-action btn-submit">Send Request</button>
       </div>
@@ -398,21 +397,65 @@
   <a class="btn btn-action" href="tel:+13462818161"><i class="fa-solid fa-phone"></i> (346)281-8161</a>
 </div>
 
-<dialog class="modal" id="appointment" aria-labelledby="appointment-title">
+<!-- Booking popup: details, then day + time + address. All of its behaviour is in js/booking.js.
+     data-api is the address of the booking calendar (BOOKING_URL in build.py). While it is empty the popup shows a sample calendar. -->
+<dialog class="modal booking" id="appointment" aria-labelledby="appointment-title" data-api="">
   <button type="button" class="modal-close" aria-label="Close" data-close-modal>&times;</button>
-  <h2 id="appointment-title">Book Your Visit</h2>
-  <form class="js-form" novalidate>
-    <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" required>
-    <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" required>
-    <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" required>
-    <input type="date" name="date" aria-label="Preferred date" required>
-    <textarea name="message" placeholder="What is the door doing?" aria-label="Describe the problem"></textarea>
-    <button type="submit" class="btn btn-action">Request a Visit</button>
+  <h2 id="appointment-title" tabindex="-1">Book Your Visit</h2>
+  <ol class="book-steps" data-steps>
+    <li aria-current="step">Your details</li>
+    <li>Time and address</li>
+  </ol>
+
+  <form class="js-form" data-step="details" novalidate>
+    <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required>
+    <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required>
+    <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required>
+    <input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required>
+    <textarea name="message" placeholder="What is the door doing?" aria-label="Describe the problem" maxlength="1500"></textarea>
+    <div class="captcha"><div data-captcha data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div></div>
+    <button type="submit" class="btn btn-action">Next: Pick a Time</button>
     <p class="form-status" role="status" hidden></p>
   </form>
+
+  <form class="book-form" data-step="time" novalidate hidden>
+    <p class="book-hello" data-hello></p>
+    <fieldset>
+      <legend>Pick a day</legend>
+      <div class="book-days" data-days></div>
+    </fieldset>
+    <fieldset>
+      <legend data-slots-title>Pick a 2 hour arrival window</legend>
+      <div class="book-slots" data-slots></div>
+      <p class="book-key">Grey times are not available.</p>
+    </fieldset>
+    <div class="book-address">
+      <label for="book-address">Where is the garage door?</label>
+      <div class="book-address-field">
+        <input type="text" id="book-address" placeholder="House number and street" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="book-address-list" aria-describedby="book-address-hint" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120">
+        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+      </div>
+      <ul id="book-address-list" role="listbox" aria-label="Matching addresses" hidden></ul>
+      <p id="book-address-hint" class="book-hint" role="status">Start typing, then choose your address from the list.</p>
+    </div>
+    <button type="submit" class="btn btn-action">Book This Visit</button>
+    <p class="form-status" role="status" hidden></p>
+  </form>
+
+  <div class="book-done" data-step="done" hidden>
+    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+    <p class="book-done-time" data-done-time></p>
+    <p data-done-address></p>
+    <p class="book-done-note" data-done-note></p>
+    <p>Need to change it? Call <a href="tel:+13462818161">(346)281-8161</a></p>
+    <button type="button" class="btn btn-action" data-close-modal>Done</button>
+  </div>
+
+  <p class="book-preview" data-preview hidden>Preview: sample calendar. Nothing is sent yet.</p>
 </dialog>
 
-<script src="js/main.js?v=9b759ef8"></script>
+<script src="js/main.js?v=06211e3f"></script>
+<script src="js/booking.js?v=7e78f694"></script>
 <script src="https://www.google.com/recaptcha/api.js?onload=onCaptchaReady&amp;render=explicit&amp;hl=en" async defer></script>
 </body>
 </html>
