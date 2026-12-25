@@ -139,10 +139,10 @@ h2{font-size:30px;line-height:34px;font-weight:700;color:var(--heading);text-tra
 .estimate h2{font-size:24px;line-height:36px;color:#fff;text-align:center;text-transform:none;margin-bottom:20px}
 .estimate form{display:flex;flex-wrap:wrap;gap:15px}
 .fields{flex:0 0 428px;display:grid;grid-template-columns:1fr 1fr;gap:15px}
-input,textarea{width:100%;border:0;border-radius:0;background:#fff;padding:10px;font-size:15px;line-height:22px;letter-spacing:0}
+input,textarea{width:100%;border:0;border-radius:0;background:#fff;color:var(--ink);padding:10px;font-size:15px;line-height:22px;letter-spacing:0}
 .fields input{height:44px}
 input::placeholder,textarea::placeholder{color:#000;opacity:1}
-.estimate textarea{flex:1 1 200px;width:auto;height:103px;display:block;resize:vertical}
+.estimate textarea{flex:1 1 200px;width:auto;height:162px;display:block;resize:vertical}
 .captcha-col{flex:0 0 212px;display:flex;flex-direction:column;gap:8px}
 /* Google draws the widget at 304x78 and it cannot be resized, so it is scaled to the 211px column. */
 .captcha{width:211px;height:54px;border-radius:2px;background:#f9f9f9;overflow:hidden}
@@ -155,6 +155,23 @@ input::placeholder,textarea::placeholder{color:#000;opacity:1}
 .form-status{flex:1 0 100%;padding:10px 14px;background:#fff;color:#000;font-size:15px;line-height:22px}
 .form-status.error{color:var(--error);font-weight:600}
 [aria-invalid=true]{box-shadow:inset 0 0 0 3px var(--error)}
+.field{position:relative;min-width:0}
+.field-wide{grid-column:1/-1}
+.field-note{display:block;margin-top:4px;font-size:13px;line-height:18px;font-weight:500;color:#ffdcc7;text-align:left;text-wrap:pretty} /* on the navy forms */
+.modal .field-note{color:var(--error)}
+.field-note[hidden]{display:none}
+
+/* Address: the list opens over whatever is below the field */
+.address>i{display:none;position:absolute;right:12px;top:14px;font-size:18px;color:#1f7a3f}
+.address.picked>i{display:block}
+.address.picked input{padding-right:38px;font-weight:600;text-overflow:ellipsis}
+.address-menu{position:absolute;z-index:5;top:100%;left:0;right:0;margin-top:4px;border:1px solid #c5ccd6;border-radius:6px;background:#fff;color:var(--ink);box-shadow:0 10px 30px rgba(0,20,45,.3);text-align:left;overflow:hidden}
+.address-menu[hidden],.address-menu p[hidden]{display:none}
+.address-menu li,.address-menu p{padding:11px 12px;font-size:15px;line-height:21px}
+.address-menu p{color:#5a6675}
+.address-menu li{cursor:pointer}
+.address-menu li+li{border-top:1px solid #e6eaef}
+.address-menu li:hover,.address-menu li[aria-selected=true]{background:var(--tint)}
 
 /* ---------- Reviews + services ---------- */
 .reviews-services{display:flex;align-items:stretch;background:var(--tint)}
@@ -443,13 +460,13 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 /* Booking popup */
 .booking{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}
 .booking h2{margin-bottom:10px;outline:0}
-.booking input,.booking textarea{font-size:16px} /* below 16px an iPhone zooms in on the field */
+.booking input,.booking textarea{font-size:16px}
 .book-steps{display:flex;gap:8px;margin:0 0 18px;padding:0;list-style:inside decimal;font-size:13px;line-height:20px;font-weight:600;color:#5a6675}
 .book-steps li{flex:1;padding-top:6px;border-top:4px solid #dbe2ea}
 .book-steps li[aria-current]{border-color:var(--action);color:var(--heading)}
 .booking .captcha{border:1px solid #d9dee5}
 .booking fieldset{min-width:0;margin:0;padding:0;border:0}
-.booking legend,.book-address label{display:block;padding:0;margin-bottom:8px;font-size:15px;line-height:22px;font-weight:700;color:var(--heading)}
+.booking legend{display:block;padding:0;margin-bottom:8px;font-size:15px;line-height:22px;font-weight:700;color:var(--heading)}
 .booking .book-form{gap:18px}
 .book-hello{font-size:15px;line-height:22px}
 .book-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
@@ -470,17 +487,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
 .booking label:has(input:disabled){cursor:not-allowed}
 .booking input:disabled+span{background:#e7eaee;border-color:#e7eaee;color:#66707c}
 .booking .book-slots input:disabled+span b{font-weight:500;text-decoration:line-through}
-.book-key,.book-hint{text-wrap:pretty;margin-top:8px;font-size:13px;line-height:19px;color:#5a6675}
-.book-hint.error{color:var(--error)}
-.book-address-field{position:relative}
-.booking .book-address input{height:46px;padding-right:40px;font-size:16px}
-.book-address-field i{display:none;position:absolute;right:13px;top:14px;font-size:18px;color:#1f7a3f}
-.book-address-field.picked i{display:block}
-.booking .picked input{border-color:#1f7a3f;font-weight:600}
-.book-address ul{border:1px solid #c5ccd6;border-top:0;background:#fff}
-.book-address li{padding:11px 12px;font-size:15px;line-height:21px;cursor:pointer}
-.book-address li+li{border-top:1px solid #e6eaef}
-.book-address li:hover,.book-address li[aria-selected=true]{background:var(--tint)}
+.book-key{text-wrap:pretty;margin-top:8px;font-size:13px;line-height:19px;color:#5a6675}
 .booking .btn[disabled]{opacity:.65;cursor:progress}
 .book-done{display:grid;gap:10px;justify-items:center;text-align:center;font-size:16px;line-height:24px}
 .book-done>i{font-size:46px;color:#1f7a3f}
@@ -637,6 +644,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .estimate form{gap:0}
   .fields{gap:10px}
   .fields input{height:46px;min-width:0;padding:10px 11px}
+  .js-form input,.js-form textarea{font-size:16px} /* below 16px an iPhone zooms in on the field */
   .estimate textarea{height:73px;margin-top:10px;padding:10px 11px}
   .captcha-col{gap:12px;padding:16px 0 0}
   .btn-submit{padding:10px}
@@ -771,7 +779,7 @@ footer a:not(.f-logo):hover{text-decoration:underline}
   .booking{padding:20px 16px}
   .book-days{gap:4px}
   .estimate-box{padding:20px 14px}
-  .fields input{padding:10px 8px;font-size:13px}
+  .fields input{padding:10px 8px}
   .mobile-bar .btn{font-size:14px}
 }
 @media (max-width:345px){

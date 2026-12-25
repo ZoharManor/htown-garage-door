@@ -25,7 +25,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 <link rel="preload" as="image" href="images/htown-technician.webp" type="image/webp">
 <link rel="preload" as="image" href="images/hero-house.webp" type="image/webp" media="(max-width:767px)">
-<link href="css/style.css?v=d07e1911" rel="stylesheet">
+<link href="css/style.css?v=83f2b5be" rel="stylesheet">
 </head>
 <body>
 
@@ -128,10 +128,15 @@
     <h2>Your Garage Door Spring Repair Estimate Is Free</h2>
     <form class="js-form" novalidate>
       <div class="fields">
-        <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required>
-        <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required>
-        <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required>
-        <input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required>
+        <div class="field"><input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required></div>
+        <div class="field"><input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required></div>
+        <div class="field"><input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required></div>
+        <div class="field"><input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required></div>
+        <div class="field field-wide address" data-address>
+          <input type="text" placeholder="Street address" aria-label="Address of the garage door" role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120" required>
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          <div class="address-menu" hidden><ul role="listbox" aria-label="Matching addresses"></ul><p role="status"></p></div>
+        </div>
       </div>
       <textarea name="message" placeholder="What is the door doing?" aria-label="Your message" maxlength="1500"></textarea>
       <div class="captcha-col">
@@ -404,14 +409,19 @@
   <h2 id="appointment-title" tabindex="-1">Book Your Visit</h2>
   <ol class="book-steps" data-steps>
     <li aria-current="step">Your details</li>
-    <li>Time and address</li>
+    <li>Pick a time</li>
   </ol>
 
   <form class="js-form" data-step="details" novalidate>
-    <input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required>
-    <input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required>
-    <input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required>
-    <input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required>
+    <div class="field"><input type="text" name="name" placeholder="Full name" aria-label="Your name" autocomplete="name" maxlength="80" required></div>
+    <div class="field"><input type="tel" name="phone" placeholder="Phone" aria-label="Phone number" autocomplete="tel" maxlength="30" required></div>
+    <div class="field"><input type="email" name="email" placeholder="Email" aria-label="Your email" autocomplete="email" maxlength="120" required></div>
+    <div class="field"><input type="text" name="zip" placeholder="ZIP code" aria-label="Zip code" autocomplete="postal-code" inputmode="numeric" maxlength="10" required></div>
+    <div class="field field-wide address" data-address>
+      <input type="text" placeholder="Street address" aria-label="Address of the garage door" role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120" required>
+      <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+      <div class="address-menu" hidden><ul role="listbox" aria-label="Matching addresses"></ul><p role="status"></p></div>
+    </div>
     <textarea name="message" placeholder="What is the door doing?" aria-label="Describe the problem" maxlength="1500"></textarea>
     <div class="captcha"><div data-captcha data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div></div>
     <button type="submit" class="btn btn-action">Next: Pick a Time</button>
@@ -429,15 +439,6 @@
       <div class="book-slots" data-slots></div>
       <p class="book-key">Grey times are not available.</p>
     </fieldset>
-    <div class="book-address">
-      <label for="book-address">Where is the garage door?</label>
-      <div class="book-address-field">
-        <input type="text" id="book-address" placeholder="House number and street" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="book-address-list" aria-describedby="book-address-hint" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120">
-        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-      </div>
-      <ul id="book-address-list" role="listbox" aria-label="Matching addresses" hidden></ul>
-      <p id="book-address-hint" class="book-hint" role="status">Start typing, then choose your address from the list.</p>
-    </div>
     <button type="submit" class="btn btn-action">Book This Visit</button>
     <p class="form-status" role="status" hidden></p>
   </form>
@@ -455,7 +456,7 @@
 </dialog>
 
 <script src="js/main.js?v=06211e3f"></script>
-<script src="js/booking.js?v=7e78f694"></script>
+<script src="js/booking.js?v=be18cd5f"></script>
 <script src="https://www.google.com/recaptcha/api.js?onload=onCaptchaReady&amp;render=explicit&amp;hl=en" async defer></script>
 </body>
 </html>

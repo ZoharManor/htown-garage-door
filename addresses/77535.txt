@@ -1,0 +1,1099 @@
+01 COUNTY ROAD 605|DAYTON|1zu
+01 ST HIGHWAY 321|DAYTON|7ou
+02 COUNTY ROAD 605|DAYTON|1zu
+02 ST HIGHWAY 321|DAYTON|7ou
+03 COUNTY ROAD 605|DAYTON|1zu
+03 ST HIGHWAY 321|DAYTON|7ou
+04 COUNTY ROAD 605|DAYTON|1zu
+04 ST HIGHWAY 321|DAYTON|7ou
+05 COUNTY ROAD 605|DAYTON|1zu
+05 ST HIGHWAY 321|DAYTON|7ou
+06 COUNTY ROAD 605|DAYTON|1zu
+06 ST HIGHWAY 321|DAYTON|7ou
+07 ST HIGHWAY 321|DAYTON|7ou
+08 ST HIGHWAY 321|DAYTON|7ou
+09 ST HIGHWAY 321|DAYTON|7ou
+1/2 E LAWRENCE|DAYTON|8k
+1/2 N WINFREE ST|DAYTON|jh
+10 ST HIGHWAY 321|DAYTON|7ou
+A BEAUTY ST|DAYTON|12x
+A BROOKS|DAYTON|2pe
+A BROWN RD|DAYTON|3w
+A COUNTY ROAD 4872|DAYTON|1y
+A COUNTY ROAD 493|DAYTON|jh
+A COUNTY ROAD 610|DAYTON|6x
+A FARM TO MARKET 1960|DAYTON|7s5
+A HUNNICUTT|DAYTON|2pm 2 2
+A LARSON|DAYTON|b6
+A LUKE AVE|DAYTON|hc 2 2
+A N CLEVELAND ST|DAYTON|2fi 2 2
+A N PEACH CREEK DR|DAYTON|1ea 4 4
+A ST HIGHWAY 146 S|DAYTON|5eg
+A SUNSET HEIGHTS|DAYTON|5n
+A W CLAYTON ST|DAYTON|gt 2
+AARON ST|DAYTON|dw 1 3 7 13
+ABBOTT CREEK LN|DAYTON|8e 2 4 4 4 4 4 4
+AGATE LN|DAYTON|9kq 4 2g 4 1 3 1 3 1 3 1
+ALAMO|DAYTON|2bd 5 1
+ALAMO TRL|DAYTON|id 4 4 4 4 4 4
+ALBRITTON CT|DAYTON|22b 1 3 1 3 1 4
+ALINE DR|DAYTON|2i 1 1 1 1 1 1 1 1 1 1 1 1 1
+ALLIE LN|DAYTON|sf 1 n 1 n 1 n 1 n 1 n 1 n 1 n 1 n 1 o
+ANDREA WAY|DAYTON|1e
+ANGELINA TRL|DAYTON|2t 4 4 1 3 4 1 3 1 3 4 1 3 1 3 1 3 1 3 4 8 4 4 4 4 4
+ANTOINE LN|DAYTON|u 2 k l 2j
+APACHE HEIGHTS DR|DAYTON|169 3 1 3 1 3 1 3 1 4 4 4
+APACHE TRL|DAYTON|6m 4 4 4
+APPLE TREE CIR|DAYTON|a6r 4 4
+ARCADIA ST|DAYTON|jk 2 1 3 2 2m 2
+ARNOLD DR|DAYTON|1
+ASH PL|DAYTON|a3y c 1 b 1 b 1 b 1
+ASTER|DAYTON|z 1 a 5 e g
+ATASCOCITA TRL|DAYTON|1 3 1 1 1 1 3 w 2 7 1 4 2 3 5 1 1 er
+AUTUMN LEAF DR|DAYTON|912 4 4 4 1 3 1 3 1 3 1 23 1 3 4 1 3 1 3 1 3 28 1 3 1 3 1 7 1 3 1
+B BROOKS|DAYTON|2pe
+B COUNTY ROAD 610|DAYTON|6x
+B FARM TO MARKET 1960|DAYTON|7s5
+B HUNNICUTT|DAYTON|2pm 2 2
+B LARSON|DAYTON|b6
+B LUKE AVE|DAYTON|hc 2 2
+B N CLEVELAND ST|DAYTON|2fi 2 2
+B N PEACH CREEK DR|DAYTON|1ea 4 4
+B SUNSET HEIGHTS|DAYTON|5n
+B W CLAYTON ST|DAYTON|gv
+BARBERS RD|DAYTON|8kz
+BARNES RD|DAYTON|3x 1v
+BARRY LN|DAYTON|j c 10 n 3
+BATCHLOR RD|DAYTON|28 1z 4
+BEAR TERRACE LN|DAYTON|231 1 5 7 5 7 3 9 3 9 3 7 3 9 3 9 3 9 1 w 3 7 1 8 1 8 1 8 1 9 1 7 3 5 3 7 1 7 3 5 4
+BEAUTY ST|DAYTON|jj 2 2 1 2p 3 2l 1 2s 2 1 1 2p 3 2 2 2p 2n 1 6 1 2j 1 5 2m 1 3
+BEEHIVES CLIFF LN|DAYTON|28z 4 1 4 1 4 1 7 3 5 3 7 1 7 3 r 1 a 1 8 1 8 1 a 1 9 a 6
+BELL ST|DAYTON|1e5 1 2 2m 1 1 2 a 4
+BENTON|DAYTON|1 2 1 7
+BEXAR MEADOWS DR|DAYTON|vo a a a a a a a
+BICENTENNIAL AVE|DAYTON|46 o q 2i
+BIG PECAN DR|DAYTON|a0 9
+BIRDS FORT DR|DAYTON|hd 4 4 1 3 1 3 1 3 1 3 1 3 1 1b 1 3 1 3 1 3 1 3 1 4
+BISCAYNE LN|DAYTON|5t
+BLACKBERRY LN|DAYTON|3s6 1 3 1 4 3 1 1 2 1 3 1 3 1 3 1 3 1 1v 1 3 1 3 1 3 1 3 1 3 4 1 4 3 1 4
+BLANCO LN|DAYTON|5k 1 3 1 3 1 3 1 3 1 3 3 25 1 3 1 3 1 3 1 3 1 3 1 4 26 4 4 4 4 1 3 3 1 5 5
+BLAZING BELLFLOWER DR|DAYTON|2y1 s a 7 3 9 1 9 1 a 1 9 1 9 a a
+BLESSINGS BLVD|DAYTON|d2n 9 3 3 8 6 8 4
+BOWIE CREEK DR|DAYTON|5t 4 4 4
+BOYCE INDUSTRIAL RD|DAYTON|w 1j
+BRAZOS TRL|DAYTON|jg 6 1 5 1 5 1 5 1 5 1 5 1 5 6 6 6 15 1 4 1 5 1 5 1 5 6 1z 4 4 4 4
+BROOKPOINTE LN|DAYTON|1j1 1 1 1 1 1 1 1 1 1 1 1 1 1
+BROOKS|DAYTON|2ml 1 1 2o 2 2 3 2j 4 1i 5
+BROOKSIDE DR|DAYTON|m8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 9s4 3 1 3 1 3 1 3 1 3
+BROWN LN|DAYTON|c1f 3 4 2l 2r 1 g 2b 9 4 3
+BROWN RD|DAYTON|3w b 1c 2 d 6 a 3 s 10 3 a 3 h 1t 2 2k 2 12 2 2 4 3t 1u 2 2 1 2 n j e a k e 1v k
+BROWN TRL|DAYTON|1 1 1 1 1 1 1 1 1 1 1 1
+BRYAN ST|DAYTON|31 2 2 2 2 2c 2 9
+BURKETT ST|DAYTON|gp 2 1 1 1 1 1 1 1 1 1 1 2 2
+C W CLAYTON ST|DAYTON|gv
+CALVIN ST|DAYTON|8e 33 5 1 1 1 28 63
+CANADIAN TRL|DAYTON|gq 2 1 3 1 3 1 3 1 3 1 4 3 1 3 1 4 3 1 3 1 3 1 4 8 3 1 3 1 3 1 4 3 1 3 1 3 1 3 1 3 1 3 1 4
+CARL ST|DAYTON|d 2 1 2 1 1 g5 2 2 2 2 2 2 2
+CARLOS LEAL DR|DAYTON|8d 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+CARPENTER PL|DAYTON|a9i 1 3 1 3 1 3 1 3
+CAYLOR CIR|DAYTON|a6r 3 1 3 1
+CECILIA COVE CT|DAYTON|2s 1 9 1 9 1
+CEDAR CHASE CT|DAYTON|b4 1 1 1 1 1 1 1 1 1 1 1 1
+CEDAR CIR|DAYTON|1g0 2 2 2 2 2
+CEDAR LN|DAYTON|1gb 1 1 1 1 1 1 1 2 2 2 2 2 1 1 1 1 1 1 2 2 2 1 1 1 1 1 1 1 1 1 1 93k 2 6 1 2b 9 8 1
+CHAMERS LN|DAYTON|2s n 10
+CHAMPIONS CUP WAY|DAYTON|a6y 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 4
+CHAMPIONS FOREST DR|DAYTON|8yb 4 4 4 b 24 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 27 1 3 1 3 1 3 1 3 1 3 1 4 23 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1w 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1
+CHAMPIONS GATE DR|DAYTON|913 3 1 3 1 3 8 4 1 4 3 1 3 1 4 4 4 4 4 18 4 4 4 4 4 4 4 20 4 4 4 4 4 4 4 4 1w 4 4 3 1 3 1 4 28 4 3 1 3 1 3 1 3 1 27 4 4
+CHERRY CREEK RD|DAYTON|2i a 5l 2 1 1 1 2 1 1 1 1 2 2 2 2b 1 1 gf 1 3 1 1 1 2 6 2k 3 1 2r 2 2 2 dn
+CHERRY POINT CIR|DAYTON|a16 4 1 3 1
+CHERRY POINT DR|DAYTON|8ng 4 5 3 1 5 1 1z 1 3 1 3 1 3 1 2f 1 3 1 3 1 3 1 2g 3 1 3 1 4 2f 4 4 1 3 1 2f 1 3 1 3 1 3 1 2f 4 1 4 3 1 2f 1 1 2 1 3 1 3 1 2g 3 1 3 1 3 1 2f 1 3 1 3 1 3 1 2f 1 3 1 3 1 3 1 2f 1 3 1 3 1 y 1m 4 2o 4 3 1 3 1 2f 1 3 1 3 1 2k 4 4 4 4 2c 3 1 3 1 3 1 2f 4 1 4 3 1 3 1
+CHESTER ST|DAYTON|1jm 2 1 1 1 1 1 2 2 7u k 2 2 2m
+CHISHOLM DR|DAYTON|104 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1
+CHURCH RD|DAYTON|2x
+CLARENCE|DAYTON|5s 1 1 1 2 2 2k
+CLEAR VALLEY LN|DAYTON|m8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+CLOWS HILL DR|DAYTON|18t 3 1 3 1 3 1 3 1 4 8
+COLEMAN ST|DAYTON|ji 1 2 1 2o 1 2 2 1 1 1 2k 4
+COLLINS|DAYTON|un 2 1 4
+COLLINS ST|DAYTON|jh 2 1 1 2 4 1 2h 3 1 1 4
+COMAL TRL|DAYTON|dc 4 4 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 4 1 3 1 3 1 4 co a a a a a a 9 1 9 1 9 1 9 1 a a a
+COMPTON DR|DAYTON|p 4l 15 z
+COOK ST|DAYTON|2y 6 5 2e 2t 8 2m 2
+COOTS LN|DAYTON|2m i 1 2
+CORN FLOWER LN|DAYTON|r 1u
+COUNTY LINE RD|DAYTON|194 bfk cs 6 4 s4 7 1 8 1 22 1 4 c a 8
+COUNTY ROAD 2302|DAYTON|7y
+COUNTY ROAD 2311|DAYTON|1j 24 r 9 23 1
+COUNTY ROAD 23111|DAYTON|z c v 1
+COUNTY ROAD 2312|DAYTON|e 1 a o 2 1j 1 k 9
+COUNTY ROAD 2313|DAYTON|1y f 5 11 p d h a 5 g j 19 x 10 a 3 o 7 15 i a c 1 12 5 1b 2i
+COUNTY ROAD 2314|DAYTON|2n 2m 1b 3g 5 1b 17 3b k k k 1 j 29 29 9 1j 1c 2o e 4 20 4y
+COUNTY ROAD 2315|DAYTON|3z w 4 a 1h 1y c 1f
+COUNTY ROAD 2316|DAYTON|u d i m f 9 9 8 3 j 3 m j 3 l k d 9 3 h 5 2 3 1 x 2
+COUNTY ROAD 2317|DAYTON|ap f q 25 1 1 2 26 i 2 t y 21 k 2n 7 7 9 1 8 b 1 4u e b a h k 9 6 5p 85 57 3r 5e k 4 6y 1g 1e 14
+COUNTY ROAD 2318|DAYTON|12 16 w s q u 5 b h 2 27 6 1q m
+COUNTY ROAD 2319|DAYTON|18 2 2 1m 19 2 9 2 1h s j x 5 12 1 1 9 19
+COUNTY ROAD 2320|DAYTON|30 1 2 1w f g l 2
+COUNTY ROAD 2321|DAYTON|y c 2 1k 11 18 b l 2 3 f h 8 6 2 7 b y 3 q 5 n f j 1b m 2 1c 7 2 1 10 y 1w 9 n 3 7 a 1i 2q 16 1q c
+COUNTY ROAD 2322|DAYTON|1w 12 g m 2 m 1 p 1 1
+COUNTY ROAD 2323|DAYTON|h 3 1m 1 v n f 5 o 5 6 v 5 q 9 l 1 y 5 m y y 4 a u
+COUNTY ROAD 2324|DAYTON|1j
+COUNTY ROAD 2326|DAYTON|4g 2s 40 4c 3q 3g 3u 9 2t 3o 3u 48 31 2 1 2f 2x v 1y j8 a 4 6q fz q y 1a 10 4d 32 2 4 e 1u 6s 1u y q 2 2 4 6 rt e 4v 4l
+COUNTY ROAD 2327|DAYTON|w 1a r o 11 s h 1 2 2 4j 4j b 1k 47 5 10 a 1k 1 5m 10 2g 1 3 2 x 9 1m 2 16 6 k 20 1b
+COUNTY ROAD 2328|DAYTON|5k 1t 1k w 25 1i 6p 3w 1o q 90 5m 26 6d 15 5 3r d i 2p 2 2 t
+COUNTY ROAD 2329|DAYTON|s 1d 7e 10 b5 32
+COUNTY ROAD 2330|DAYTON|8e 13 ft 14 10 2 3t 2o e a
+COUNTY ROAD 2331|DAYTON|1n 8k 3d k 2 a b s 6 f l q g m v 18 5 8 2 n a 2 1h 1q 1o 1o d h 1 2 1g2
+COUNTY ROAD 2339|DAYTON|28 c y 2 22 2a 1h 4t r q z q r 2 n 1 p 1 p 1 p 1 q 1f 1 p 1 n 2 1 p r q p r
+COUNTY ROAD 2340|DAYTON|1t 5 5 1t 2 o 1o 6 16 8 e 1s t b 14 2 4 q 1r a 4 6 a a a a a a
+COUNTY ROAD 2341|DAYTON|g 3 1 k x r 1 8 u 7 c 1 s q 7 10 7 l b 9 f l h 7 7 1a 3 j 9 d f 1 8
+COUNTY ROAD 2342|DAYTON|k 10 1e 1 12 x 1 z 10 1h h l 11 1 j 8 b j j j j 12 1 11 j j r a 1 12 3 k f 9 4 4 2 2 h 11 1 12 5 x h a b
+COUNTY ROAD 2343|DAYTON|l s c 14 16 k l 14 7 f u b l 1 19 2 f h v 5 1 v 3 v s j b s 5 u k 4 2 w 6 4 k l k o m b 10
+COUNTY ROAD 2344|DAYTON|1u 9 2 2 n l 5 b r 2 a d i 17 1 s j x z a 1
+COUNTY ROAD 301 N|DAYTON|v4 k c c 1r 6 3y 2h q 9 d 30 a 3c k a 19 2 a9 3 f l g e 5 2n
+COUNTY ROAD 301 S|DAYTON|2d z 4 w c 2 b 2 t 1j 11 4 n 2 l 4 2 2 2 v 21 1u u y 1a 4c 1m 1c v 1q d 2e 36 2u 2 4 1 2t d 1 h 7 17 7 1h c 1i 2 n 2 31 12 1b 1d q a 14 s 2 l 11 1a a k 2c a t 1 s a q i 2r 20
+COUNTY ROAD 3011|DAYTON|1m 5 e a 11 2 7a 1y u c 6 a 2i 8 k b f 8 i 1c 6 h 1 h 5 1m 2 1e a 1 1 8 9 1 a a a a a c 19 3 6 2 3 2 22 24 3d 8 w n l w e o 24 4i 1 w 5 3 1h 2a 2 2 1e 1p 2 z 1b 1d f p 3 11 14 1f 1 k 7 1 23 3x 5a 19 2 1k 31 2 17 2q 1u 2w a 5 4 a 2g 5 l 1h 16 f 8 6 2 s 10
+COUNTY ROAD 3011A|DAYTON|1f 2m 1q b 1u c l 1i 3 1 1x k 1 8 8 2 2 2 2 12 3r 7 1w 10
+COUNTY ROAD 3012|DAYTON|5x g 1j 1 4 f 3a k 9 2 1p k u
+COUNTY ROAD 3013|DAYTON|u 2 n u p 17 h 1i 7 1 2h 1v 6 b n m 2 3
+COUNTY ROAD 3014|DAYTON|1k 1 o 12 2 b 2a 7 27
+COUNTY ROAD 3015|DAYTON|m h 1m r m p p 22 5 1p k k 1 s 23 u f 5 j b 1d 2t 1w
+COUNTY ROAD 3016|DAYTON|1j 6 b 3 1 6 1t k w u 1g 8 2 a z 9 m 12 b 13 v 13 6 e 4 4 3 1
+COUNTY ROAD 3017|DAYTON|1j 11 2 2l 1c 6 i o 8 4 g 8 2 4 4 z 7 t l e 1p 1d 1m
+COUNTY ROAD 3017A|DAYTON|37 21 2f 10 2 n 3 1i k i 2 1 n
+COUNTY ROAD 3017C|DAYTON|a 15 w k w 1s 2 u 1q 1k 2 2t 3 4 4 k 2
+COUNTY ROAD 3018|DAYTON|2n h t 19
+COUNTY ROAD 3019|DAYTON|b 2s i 2 2 3q
+COUNTY ROAD 303|DAYTON|7g 5 1r j 2 l 3r u 47 6
+COUNTY ROAD 303A|DAYTON|a0
+COUNTY ROAD 303B|DAYTON|11 20 22 g x 1
+COUNTY ROAD 303C|DAYTON|u 1 r 9 1 14 h
+COUNTY ROAD 304|DAYTON|32 z t 21 2 c t 1 2 7 1e h f 5 13 1f 16
+COUNTY ROAD 3040 N|DAYTON|33 v
+COUNTY ROAD 3040 S|DAYTON|16 11
+COUNTY ROAD 400|DAYTON|1b j h a 5 2 a 27 m 1
+COUNTY ROAD 4001|DAYTON|2c 8 a c 8 2 g 1 q 1h m p i 2
+COUNTY ROAD 4002|DAYTON|o 3 d 11 5
+COUNTY ROAD 4005|DAYTON|h 1 13 g 5 4 9 9 3 i
+COUNTY ROAD 4006|DAYTON|q 9 d a j 1 12 c r
+COUNTY ROAD 401|DAYTON|14 2 15 7 2 1 3n 23 25 k c f 1m l a 12 2l w d b 8 2 d 2t 1 17 11 b 2d 2 15 o q 2 9 j 11 q 5 w w 4 26 1k 1k 4i 2 3 o q j 1 w 1 g 3 q j 3e u c
+COUNTY ROAD 4010|DAYTON|8 s 7 2 b 8 7 f j k 20 11 1 1 f 1 8 b f b v c 9 r 3 s e 3 3 b 1 x x i c 5 e 3 2 d g 8 d 1 a
+COUNTY ROAD 4011|DAYTON|t g 7 d t 14 n 2 u x l b 3 t 20 3 1h 5 7 h e 1q m p 3 z 1 w i l 1d 1 1
+COUNTY ROAD 4012|DAYTON|n 7 c 3 h o 1 l d 7 u 7 a 3 9 j j f n 8 3 i 7 c 7 5 9 g f b d i f 1 k i 8 2 k 9
+COUNTY ROAD 4013|DAYTON|q h f e 5 n 2 b s b 1 a 7 7 d 5 7 b 2 1 2 5 2 8 2 h 3 3 4 f 8 3 a 9 d g 3 f 5 5 1 5 6 7 1 l 9 b e 2 7 6 d
+COUNTY ROAD 4014|DAYTON|e 4 x 5 b h 7 1 z d a c 7 e h 1 j 5 k x 5 r m f 9 9 f 7 5 g 7 4 6 2 f
+COUNTY ROAD 4015|DAYTON|p 1 n 1a b 1n 5 s j 1k v m u 3 i d h g 1 h 1k 8 u k 3 e 1
+COUNTY ROAD 4016|DAYTON|t
+COUNTY ROAD 4017|DAYTON|k c 1 l v 9 h d u 9 9 7 b 4 2 8 2 l b 3 2 8 m a h m 1 l 5 f 1 2 g 1 d 5 3 3 2 s 4 2 m 9 3 v 9 o s 23
+COUNTY ROAD 4018|DAYTON|ao6
+COUNTY ROAD 4019|DAYTON|36 w 1z 1c 2d 24 22 6 12 k s 3 g q a a u 2 9 a 1
+COUNTY ROAD 402|DAYTON|1r i 3y a 2 2k 3y 2 2 6 2 y 2 a e 2 e a 6 a o 2 a
+COUNTY ROAD 4020|DAYTON|l d r h f 5 f 7 d 9 b 9 b 7 d b 9 c 1 k r 9 d g d j 5 i m 9 f 1k h 9 15 3 c 3 d 3
+COUNTY ROAD 4020A|DAYTON|o 5
+COUNTY ROAD 4020B|DAYTON|b 1 n 3 j m b b f 7 j 3 j 3 m 1 11 f 1 k q 5 j k c 10 i 13 3 l m 1 m 3 j 7 f b b f p 1 o 1
+COUNTY ROAD 4021|DAYTON|45 2b h q p 2p 2 18 j r r 3 o 1d f k w n 1 r 1 u
+COUNTY ROAD 4021A|DAYTON|1m k 3 m b 5 g 5 m f 9 17 g
+COUNTY ROAD 4022|DAYTON|z 4 5 1 c l 5 7 b f 7 9 p 1 i 1 6 8 d 1 1 1c 1f 1d b 7 g 3 d a u
+COUNTY ROAD 4023|DAYTON|o v 3 u g h 7 c 1 13 5 d 3 4 5 3 f 3 d 1 4 h 9 e 1 b 7 m k a k 9 b b p 2 c n 1 m 5 i k 5 a h 13 3 3 e d b 7 7 p 1 e m
+COUNTY ROAD 404|DAYTON|h 3 1y 7 k 1 12 h p l h 2 j n 2 t r t b t q n b n o 4 b 2 q 7 12 3 10 d 1 h v d 1b y m g c 14 n a 5 1r
+COUNTY ROAD 4041|DAYTON|2c 8 3 n f g 13 1 n 1
+COUNTY ROAD 408|DAYTON|k q 1m 9 f c 19 t k i 3 z 5 e n 1 11 p f n 11 d p v
+COUNTY ROAD 410|DAYTON|p 1 t 1 12 f n p w t 5 1g 1 m o 1b 3 1k 5 e o t b n 1c v 9 3 z t 10
+COUNTY ROAD 411|DAYTON|i 1 11 1 20 8 3 14 q 9 x b p 3 8 w d 19 12 b l h 1d 1c h l h l f 7 v 7 r 1z 16 1i p 1 z
+COUNTY ROAD 4110|DAYTON|r 1 o m 1v 18 m 1 r 7 3r 1 r a
+COUNTY ROAD 4111|DAYTON|2m d f b 19 7 j 7 k l 10
+COUNTY ROAD 412|DAYTON|c 1 18 1 r 9 r 10 h j 7 3g 1e h 12 l h g 5 b 1w 7 v 17 z 3 x 5 9 t 2g 3
+COUNTY ROAD 414|DAYTON|p 3 k w 14 z l p h 1c 3 19 r c h i 3 11 1 11 1 11 1 11 1 11 1 11 1 11 1 11 1 12 3 16 l 9 1c 1v 13 17 14 f 1
+COUNTY ROAD 417|DAYTON|b e 1c 6 f b o t 1 2 1v c 1 h y k 3 j e b m 9 2 v o 3 r p 15 o 2 2 t 1d 14 w w 5u bh 76 30 1
+COUNTY ROAD 426|DAYTON|n j w k x 1 i
+COUNTY ROAD 4261|DAYTON|10 e e 2q 3 f 10 f h h 1 i h 3 i o b 12 5 2c 5 h 6 n 1 e 8 7 3 b j o i k l
+COUNTY ROAD 4262|DAYTON|o m 3 f 5 6 h d
+COUNTY ROAD 4263|DAYTON|v 9 k 5 c 3 3
+COUNTY ROAD 4264|DAYTON|13 q 7 b 8 1m h 1 5 d 6 a l 5 f u 8 q a 1 7 a 5
+COUNTY ROAD 4265|DAYTON|v 3 v 5 7 1 d 7 g 7 p 9
+COUNTY ROAD 4266|DAYTON|u g 1 l 1a g g i n 7
+COUNTY ROAD 4267|DAYTON|x t g r b i c 5 d o k g g 3 f c e i m e 1m 2 1 g 5 d 1
+COUNTY ROAD 4268|DAYTON|i 3 1g
+COUNTY ROAD 427 LOOP|DAYTON|j 2b 1k f 7 v f 1x e 1 n d h u 3 4 k 1g 7 4 n y
+COUNTY ROAD 427 N|DAYTON|a q r 7
+COUNTY ROAD 427 S|DAYTON|h m
+COUNTY ROAD 428|DAYTON|f 5 r 3 l 1 2 j 7 n 7 14 j 3 8 q g b f 5 d h i 5 t 5 u
+COUNTY ROAD 4281|DAYTON|a y 3 d b 7 5 9 9 h 9 6 7 e d g f t 2 v 1 o 8 a 5 14 16 1d k q 3 a o y 1 q i 3 u 17 7 1 4 e g 5 3 4 o 4 l
+COUNTY ROAD 4282|DAYTON|1z d d y
+COUNTY ROAD 4283|DAYTON|k i t 3 5 7 7 9 e e j e r e e l j d 5
+COUNTY ROAD 4284|DAYTON|16 1 r 1 b 1 d c 2 s 5 o 1c b b g b 8 7 4 2 5 k g g q g d 8 1 2 3 l b l 19 3 2 5 d s 5 f 3 7 d 7 g q 5 j 1 i 3 c 3 e 7 b n
+COUNTY ROAD 4285|DAYTON|1a 10 1
+COUNTY ROAD 429|DAYTON|f 9 d h j 9 b 9 j 11 7 n m 5 e g e e 7 14 f
+COUNTY ROAD 4291|DAYTON|u c b b 1r l f 9 c e r 6 d f f d h y i
+COUNTY ROAD 4292|DAYTON|1l d r 6 e 8 o b k 7 3 b e s k
+COUNTY ROAD 4293|DAYTON|12 u n 1
+COUNTY ROAD 4294|DAYTON|k q l 9 d
+COUNTY ROAD 430|DAYTON|u 1 w d i 1 8 9 e y 1e b f
+COUNTY ROAD 431|DAYTON|b 2 5 d k i a d 8 15 o m a 7 k b m
+COUNTY ROAD 432|DAYTON|1l z b q b x l 7 f 15 5 d 9 w 7 d 3 o a 5 n j 9 3 p b d e b w o
+COUNTY ROAD 4321|DAYTON|l 17 g s 7 p y 1m o k g 5 9 d 7 p 5 q f d 5 g 1 8 7 z 6 6 h f p 5 14 2 p 5 e q s
+COUNTY ROAD 4322|DAYTON|e n 3 3 j h 7 z 1 s l b 6 3 k d c
+COUNTY ROAD 4323|DAYTON|x h 5 5 o t b a 5 m 9 11 l f b
+COUNTY ROAD 433|DAYTON|f 14 m w
+COUNTY ROAD 436|DAYTON|r 2 9 r b r b r b r 4 7 2 p b 9 i b r b r b r b h b 7
+COUNTY ROAD 438|DAYTON|12 3 v 5 t 5 t 5 2 r 5 i k
+COUNTY ROAD 440|DAYTON|12 b p p b r 10 q r 1g 5 i 1d d 15 d f d 2 q q 1 p 5 n 7 u 3h 1 f e r s 1f 1d 1e
+COUNTY ROAD 4400|DAYTON|16 l b 13 5
+COUNTY ROAD 4401|DAYTON|20 10 10 1p b j 2 m 9
+COUNTY ROAD 4402|DAYTON|1r 11 2 1z l
+COUNTY ROAD 4403|DAYTON|1s 1e d
+COUNTY ROAD 441|DAYTON|h v 17 1f 2 9 3 g q m i 7 16 n 5
+COUNTY ROAD 443|DAYTON|r 1c m d 17 1 1b a t d r 13 h 3 n 17 a f 8 z v c q 11 h u d 2l 8 t y 1 n 1i v 1s 1c 1b 1l 9 g b 4q 3 q 3 8t 3
+COUNTY ROAD 4431|DAYTON|2l 1m w r 3 12 y f v e a 1 2g
+COUNTY ROAD 4432|DAYTON|cn k p x 3a c
+COUNTY ROAD 4433|DAYTON|s j l r 2
+COUNTY ROAD 444|DAYTON|7 1l 9 n 10 6 6 7 11 d r p l x y 1 1 1v 2 2 2 2 1 1 8 d 12 7 g d h b c 9 z b 9 16 n 2 f m q 15 d i p 2b 7 v 2 1 1 g j 3 2 4 j 5 21 s
+COUNTY ROAD 4443|DAYTON|4 7 1i p n 1 i k 2q 2o d g
+COUNTY ROAD 450|DAYTON|13 1 1k f 4 r 7 15 m 1d 3 11 2 b i 1 j k i 1e 1 1 w 3 2 5 19 2 e q 5 n e f 9 2 i 7 b t p k q 5 n 2 h h 2 j f j f g h p 9 6 5 a a 6 c g 8 6 h x 4 r l h d o m h 2 2 14 2 3 14 2 d x i 16 v m 2 3 j a
+COUNTY ROAD 4502|DAYTON|y 2 l k 1d 1z 8 l j c
+COUNTY ROAD 4503|DAYTON|z 26 2 7 7 l f 3 13 2 6 m 1 13
+COUNTY ROAD 451|DAYTON|j 1o o 8 2 d b 8 f 3
+COUNTY ROAD 452|DAYTON|e h r 8 f m r 3 m 7 i 1x 10 1q e 2 1b c
+COUNTY ROAD 453|DAYTON|28 t h 8 i n e 2b 3 z 7 i 5 d h 9 i 18 s s 7 3
+COUNTY ROAD 4531|DAYTON|k i f o 5 c 3 n 7
+COUNTY ROAD 4532|DAYTON|i b p 1 l 5 3 e j 2 3
+COUNTY ROAD 4533|DAYTON|1 1 l 10 8 10 g s k 2 f f
+COUNTY ROAD 4534|DAYTON|h 1 l l d 7 9 3 7 9 b
+COUNTY ROAD 4535|DAYTON|9 6 l 3 c 5 f j 1 o k 5 6 b k j 1 3 1
+COUNTY ROAD 4536|DAYTON|6 3 c 3 g e g c w 1a i 1a
+COUNTY ROAD 454|DAYTON|1e 1 l 3 t j h l 1 37 2 z 7 9 1 t c m 2 k 1m
+COUNTY ROAD 455|DAYTON|ar i 1t 5 30 1q 3m 1y 2i 5u 6 2 2
+COUNTY ROAD 459|DAYTON|1q d 7 b 6 12 3 5 1 8 f 9 f 3 6 f 9 f 9 f o a g b 5 3 l 3 5 c 6 4 4 4 j 1 u v 1
+COUNTY ROAD 4591|DAYTON|v y 6
+COUNTY ROAD 460|DAYTON|3h 1a t 1 10 b 1 1a z 9 k 1o 1z 3 19 u w e 1y 2y p r 8 d g b 2 1 q 6 4j 5 19 o 8
+COUNTY ROAD 4602|DAYTON|3y
+COUNTY ROAD 470|DAYTON|3c j 2d 1 1n 1 u 14 2r 1k 22 19 k x a 4z t 16 1 z 3 x q 5 5 w w w w w w a l 3 7 m t
+COUNTY ROAD 4700|DAYTON|n 1 14 u u u u w w t 3 w n 9 w r 5 w u n 1 a c 16 x 5 12 1 10 1 z 3 x 5 r b h j 2 7 s 3 p s n 5 s 5 15 a x a s
+COUNTY ROAD 4701|DAYTON|3 m 14 l b w 8 h 9 w d l 12 2p
+COUNTY ROAD 4702|DAYTON|n 1 15 1 z 1 z 1 z 1 v 1 r 1 r 1 s r 1 r 1 r f
+COUNTY ROAD 4703|DAYTON|n 16 1 z 1 z 1 z 1 v 1 r 1 r 1 r 1 s 1 9 h 1 14
+COUNTY ROAD 4704|DAYTON|1t 1 z 1 z 1 z 1 v 1 r 1 r 1 r 1 r 1 r 1 r 1 s y
+COUNTY ROAD 470A|DAYTON|11n o g 7 a a 6 3 s 9 t b d f 7 1n d i 9 h 1 k 5 b 1 c b 3 e 5 9 k i 8 c i e m i o
+COUNTY ROAD 470B|DAYTON|1c g e e c c q c k 2n 14 10 m g e o
+COUNTY ROAD 479|DAYTON|8m 1j f z z 5 a k v 9 3z 2 8 2 o 10 k 1c 7 5 f j 2
+COUNTY ROAD 480|DAYTON|i u s d f s s 5 n e e t 7 27 1
+COUNTY ROAD 4801|DAYTON|1f y 1 1 u 1 l b h f d s g f b p 1 1a q 7
+COUNTY ROAD 4802|DAYTON|2 1 l a 1d 3 1l 2h i 1d 2 5 6
+COUNTY ROAD 4803|DAYTON|1k i d d p 1 y r a b 5 8 10 12 4 2
+COUNTY ROAD 486|DAYTON|a 39 4 1n 1p 19 a 1x x 14 57 j 4 4k 55 a a a 1e 7u i 12 a 12 1c g u 1 1 g p c b 16 j 4 j 11 3 2 2 2 12 a a 3 j 11 5 2 2 2 t 7 b v 2 1 b 1d 2 j r f f g 1 4 6 w a t d 16 1g 47 2 1w 1y 2 7k k ba 5t 14f
+COUNTY ROAD 4861|DAYTON|w 1h 5 v 3 w 1 z 1 x 3 x 3 10 10 10 15 3 12 1 h a n 1 16 3 w 1 x 1 b x
+COUNTY ROAD 48612|DAYTON|k 12 5 p 3 a h 1f 5
+COUNTY ROAD 48613|DAYTON|n 16 12 18
+COUNTY ROAD 48614|DAYTON|n 15 14 17 1 z 6 j 1 6 i 18 2d 1c 2
+COUNTY ROAD 4862|DAYTON|11 l w 1 x 1 v 1 z 1 x 1 2f
+COUNTY ROAD 4863|DAYTON|14 1 1d 1 x 1 t 3 x 3 r 7 v n b 8 q 14 11 5 4 r d 11 7 18 1 11 7 p e a 6 1 1k j 9 17 w y y 8 q y i
+COUNTY ROAD 4864|DAYTON|l o 9 3 g u s h b f d
+COUNTY ROAD 4865|DAYTON|u 1j 13 9 17 b 3q k z 13 12 1e 8
+COUNTY ROAD 48652|DAYTON|11 1 j 1 u 1 r 1 t 1 t 1 s 1 t 1 1b 3 r 3 r 3 p 5 j b
+COUNTY ROAD 4866 N|DAYTON|1s 9 1 d 3 y
+COUNTY ROAD 4866 S|DAYTON|1n 5 1e t 1
+COUNTY ROAD 48662|DAYTON|nr 33 n 1 s 1 r 1 r 1 r 1 r 1 r 1 q 1 r 1 r 1 r 1 g b 5 b 5
+COUNTY ROAD 4867|DAYTON|2 h 1r 3q j 14
+COUNTY ROAD 4868|DAYTON|w d 12
+COUNTY ROAD 4869|DAYTON|9 j 17
+COUNTY ROAD 4869A|DAYTON|4q m 10
+COUNTY ROAD 487|DAYTON|f 1j v 9 t s h j h n 10 w w 10
+COUNTY ROAD 4870|DAYTON|3e d
+COUNTY ROAD 4871|DAYTON|g 16 w p 9 12 d p p 5 m 9 1 3d 7 9 5 2 2 2 3 f 11 1c a
+COUNTY ROAD 4872|DAYTON|1y k 5 i g a 2 7 1 1j f 9 j 2 j 5 1 24 1 2 i 3 6 1 u d b d b i 8 4 1d n 1 h 1
+COUNTY ROAD 4873|DAYTON|u 3f f 7 h 5 4 4 12 3a 1 1k 2 2 v 1 g 2 e 4 1 1 1c 1e u 2 m 2 11 d 18
+COUNTY ROAD 4875|DAYTON|1m 1b 1 5 2 2 1o 5 2 i 1
+COUNTY ROAD 4876|DAYTON|2i f 1w 10 i 18 16 c 1a 2i 1s u 10 16 1 1 2g 1c 1 3c y 10 59 3c 2 3q 4q 2
+COUNTY ROAD 48761|DAYTON|w s 1 v 1 v 1 d e 3 h m 3 v 7 j k l 3 j 3 j 5 h 3 j 3 j 3 j 5 h 3 d 1
+COUNTY ROAD 4877|DAYTON|i 2a 2 a 7
+COUNTY ROAD 4878|DAYTON|1d d w s
+COUNTY ROAD 4879|DAYTON|19 12 25 5 v 2 t 13 1 b u 8 1t 1 d p 3 v v 1p 12 12 12 s d 21 1k
+COUNTY ROAD 4881|DAYTON|10 5 1f 1 12 d 9 l 1 y 5 r 1 v 3 y 1 2 v d 2 h 1n 5 f a
+COUNTY ROAD 4882 N|DAYTON|5 30 3 x 9 11 10 1a 1d 3 i
+COUNTY ROAD 4882 S|DAYTON|q 18 1 10 1 11 3 a t 1 q 1 l 7 l c q s m o m 7 v 5 x f 1 g c a 3 11 f h w 3 x e k h l b r u w 3 v 1 13 1 11 y x 7 2 6
+COUNTY ROAD 4882 W|DAYTON|l k n j 2 n
+COUNTY ROAD 48820|DAYTON|m 1 11 1 s 9 j 9 k w 12 c q 2 1j 1i 5 u 9 j n b n f 15 7
+COUNTY ROAD 48821|DAYTON|n 13 1 z 1 x 3 z 3 x 1 2a b
+COUNTY ROAD 48822|DAYTON|n 13 1 z 5 n b
+COUNTY ROAD 48823|DAYTON|n w d d 10 h
+COUNTY ROAD 48824|DAYTON|o 1 z 1 z 5 r h 7 r 1 v 3 y 7 j i e 2 q u b j 9 l 9 l w r 14 11 5 21 n 9 o 1
+COUNTY ROAD 4891|DAYTON|o d l 2 f l d t 3 y w 9 v 5 3 19 5 t b n j 6 7 10 19 b 2 t l d j d j 1j 1a 3 y 1 z 1
+COUNTY ROAD 4892|DAYTON|1s 3 9 9 k m 3 f p p f j d y u s 1 v h f 1 n
+COUNTY ROAD 4893|DAYTON|1e b d 1 9 2a 1 11 1 2 v 2 3 12 p 2 v 1k 4 3 9 a a i k 3 x 1c e 1 w j 11 2 h e 9 2x 12 z 9 3 g 6
+COUNTY ROAD 4894|DAYTON|6 s p 14 1a j y z 12 r 2c 1 11 1 4 v 9 12 2 d w z e 6 k 43 4 1e m s s 1t 14 a u 10 1u q o
+COUNTY ROAD 4895|DAYTON|8 o 10 1 v 7 w 1 16 10 z 3 7 q f p b 8 i 8 12 4 v 2 13 3 z
+COUNTY ROAD 4896|DAYTON|3b 3 k n
+COUNTY ROAD 490|DAYTON|21 1 19 u r 1 1c h 27 1s 1e 8d 18 am v r f 4 9 s s 1t 9 j t
+COUNTY ROAD 4901|DAYTON|z k 1a k 1 a m 7 p d 7 b d 12 7 d p b 9 8 3 d 7 9 8 7
+COUNTY ROAD 4902|DAYTON|1j 2 b f h 6 5 h b 2 f r 3 e b t s 1k s s o f l 7 2 5 i 5 6 8 2 1 k g u 1d 8 d 5 6
+COUNTY ROAD 4903|DAYTON|q h b p 5 c 2 1
+COUNTY ROAD 4904|DAYTON|1w d 3 d 7
+COUNTY ROAD 4905|DAYTON|1g 5 b 3 o 1 1 1
+COUNTY ROAD 4906|DAYTON|2t s s 8 k s s 14 o
+COUNTY ROAD 4907|DAYTON|16 9 11 3 h h a 1 8 9 2
+COUNTY ROAD 491 N|DAYTON|3q k k k 16 a 4 6 8 e c g 54 a 4g 3u 2 2s a 1v i t 7 h 11 20 18 a j k f e l j 1a 8 1b 7 1i j 1o
+COUNTY ROAD 492|DAYTON|i y n f d y i 1 17 1 11 1 t 8
+COUNTY ROAD 4922|DAYTON|p 4n 8 j 1b 3 23
+COUNTY ROAD 4923|DAYTON|u 1p 15 v 1d p 3 j 9 10 1 s s s l 7 n 1q r 3 v 2e 17 i u u q 9 c 7 u q s s q 9 8
+COUNTY ROAD 4924|DAYTON|26 3 n 7 w f s h 9 1c
+COUNTY ROAD 493|DAYTON|bj 1h 2 1e 1n 3e
+COUNTY ROAD 494|DAYTON|5w 1e 2d 7b e
+COUNTY ROAD 495|DAYTON|2q 4q u 8 1k 8
+COUNTY ROAD 496|DAYTON|12 12 y a 8 c 2r
+COUNTY ROAD 5200|DAYTON|5eg
+COUNTY ROAD 601|DAYTON|16 c 4 1b q o 14 c a u b 1j w l 19 k 4 q m g 6 1c 1c 2 2 u w w u 7 l u 4j 4g
+COUNTY ROAD 602|DAYTON|5g 3l o 6 k 1o 4 u 6 f k u 9 l u 22 a 25 2 5 r 2m 13 a 2 2 a 3 s j m 2 g 2 2x 2z 2f 2n a 20 5 h a 12 24 o o q 28 g 1y k 20 a 1m 18 2 16 10 3u 4 4 2 2 2 2 1u f 1 9 6 4 3 1 1 2 2 2 3 c 1m w y y w f 2 h 9 n b n h 4v 8e 5 8e 1x 5 2h 1o 2 3w o 2m g 1z 1v 16 4u 7s 32 d 11 2t 1r 60 2 3f 6 4 20 1 1 m t f 13 1 s 3 2 2 2 v a 16 2 5 5 1g u 21 2v k 1g 2v 2c 1o 2 2 2 4 c 1c 10 y 1i z 1t de
+COUNTY ROAD 6021|DAYTON|2r 1a 32 a z 4 3 4 e s w y 8 i i 28 e 1k m 1m 49 a 1l 2a n b i 28 k 3 25 1b j d 9 1b h 3 3 5h
+COUNTY ROAD 6022|DAYTON|1u 1 1 23 b 5 b 1 a b 1 e z f k c r x n l 11 f 2 h 10 1 15 2 15 3 15 2 3 2 2 15 l 1 1l f 19 2 1 r 5 p 5 p 5 1a l 7 d m e n
+COUNTY ROAD 6022A|DAYTON|s 9 10 q m 1 19 1 2 2 18 m q 1b 17 1 1d 18 4 q 2 4 s 3 z 9 4 k e 8 1 1 2 2 15 2 3 17
+COUNTY ROAD 6022B|DAYTON|i 7 1n f j y 1 r 1 h 7 d 2 1i 3 t 1 s 3 w 2 g i f d n 5 n 2 3 a d 5 s p 3
+COUNTY ROAD 6023|DAYTON|20 1 i d 7 d 5 h 3 9 9 b 9 7 h 5 l 9 9 b 5 3 i h 3 m g i 1
+COUNTY ROAD 6024|DAYTON|a a c j b 9 o 5 b o d 7 d 3 f 7 d 3 7 b f j 3 7 17
+COUNTY ROAD 6025|DAYTON|1c i 4 i
+COUNTY ROAD 6026|DAYTON|15 8 1g 1 y e 1 2c 1c 1a 8 10 cg 4 4 20 1s u 4 w 12 i i m q 1i 2 1h 1f 2 1 t k 2h 1 z j 1u 6 2 q 10 38 1w 2 s 2q s 1c s c 8 g o 16 c 5 c n 3 13 1g 1 2 1r 1m w
+COUNTY ROAD 6027|DAYTON|1x 1 s 1 e 16 8 24 1t u 2 y i 1 1b t 14 n l h n e 16 44 y
+COUNTY ROAD 6028|DAYTON|k y 2n 9 3 18 1 d q u 1 a
+COUNTY ROAD 603|DAYTON|8y 1o t 3 1 5 4 4 2 q d a b 5 7 3 h 1 i b 12 j d 2h 4 7 k 1n o 42 3 11 14 4 r y 14 a 4 5k 8u 1k 16 b b m n 9 m o h 5 k 9 d v 1 m 23 2 6 34 4 1g 10 ap y 20 16 2
+COUNTY ROAD 6031|DAYTON|m k 8 s 9 l 5 f 1h 7 x 5 e 2 2 2 2 g 5 c 1 7 o r d h a 1 9 5 5 a u b g 3 j 2 8 l o l 1h 1 p 3 d g 16 1i f c 2
+COUNTY ROAD 6032|DAYTON|1y 5 n o b i b
+COUNTY ROAD 6033|DAYTON|1u y 21 1
+COUNTY ROAD 6034|DAYTON|11 j 3 k x 5 3 a u g
+COUNTY ROAD 6035|DAYTON|11 e s k 5 5 i 10 7
+COUNTY ROAD 6036|DAYTON|i k 7 b 1g o
+COUNTY ROAD 6037|DAYTON|11 5 d l 9 f b f
+COUNTY ROAD 6038|DAYTON|14 2 c
+COUNTY ROAD 604|DAYTON|3t 3 5 1q g 2 36 2 4 6 c a m 2 2 2 2 c 3q a 1a 2e r m 1 c 8 2 6 6 8 i k 1x l 2c y 1k k k 10 2e p 2 b 3o 4 1y 3b 15 1 16 1 6 h n 1 12 3 l l 3 1k 1a p 5
+COUNTY ROAD 6041|DAYTON|1y 2 2 q 1 5 1m a m k w 11 a
+COUNTY ROAD 6042|DAYTON|2m 8 1 1 2 54 a a q 4 14 3d 11 1i 2 2 4 6 4 6 g q 4 i c a 6 1 b c a 2 6 e u 2 2 2 1e 1e
+COUNTY ROAD 605|DAYTON|q8 1k y u d p d 2 9 b c d 17 15 p t j 14 c 1n 3 m m i 1 n m 7 f k t m 6 3k 2l 2m w 2 i 3s 5 x 1m f z 2 f o u b i 2 5 b t f 6 4 u g h q 1 2 x 4k g d 4w 2e 2e 5m 3 k 7 w a 4g 22 1a 2e a 3o 1 1b 1w 2i y y w 3e 5n 5o 2c 21 1r jx 1k 65 2 2 30 q 1s 2 2k 20 w 16 a a 10 26 1 1o 77 1y q k a 1g 8 m y 18 5 l k 1n l e p 8 g j h 2 r 1p 3 e 7 c 3 k 7 4 11 b 14 16 26 18 s 6 4 1 11 16 10 y 2f 12 40 r 28 1k 52
+COUNTY ROAD 6050|DAYTON|2e 7 y y w m l z 9 x u s b h l 5 t 1 q w
+COUNTY ROAD 6050A|DAYTON|1y d w l b n 1e b
+COUNTY ROAD 6051|DAYTON|14 5 e 5 e 7 2 9 f 3 l 2 h 6 4 3 p 9
+COUNTY ROAD 6052|DAYTON|11 13 w g 7 p w 3 7 p o 3 18 s 8 4 e 10 16 1 1v 3 2 s a 9
+COUNTY ROAD 6053|DAYTON|3i 5 u 6 b n x 7 n b y w v 1 1y 1 18 8 5 18 14 2 c 6 e w 3 12 11 18 14 s a 1d 5 2 3 19 1d 2 17 10 12 10 2 n 1 z 1 2 11 1 17 1 19 1 6
+COUNTY ROAD 6054|DAYTON|28 5 g 5 x
+COUNTY ROAD 6055|DAYTON|k1 l d m c 9 3 j 5 j 3 m d 9 d b 6 7 b b b d b d 9 o d o m
+COUNTY ROAD 6055A|DAYTON|25 b a e 9 d b d 9 d b d 9 d b d 1 1 7 f 7 f
+COUNTY ROAD 6056|DAYTON|4t 2 1v 1v 1 1m p 19 7 1p 1o
+COUNTY ROAD 6058|DAYTON|m o h m a 12 b 6 6 d 7 2
+COUNTY ROAD 606|DAYTON|12 2 1a u 14 g
+COUNTY ROAD 607|DAYTON|14 4 a 5 c b 2 3 2 7 2 9 a h 5 z 3 2 10 d 6 1 j 1k 4 r 4 6 e
+COUNTY ROAD 608|DAYTON|1l a c b 1i 1f 3 1w m 7 3 k 13 12 4 6 64
+COUNTY ROAD 609|DAYTON|27 2y 64 2p 3 3n
+COUNTY ROAD 610|DAYTON|74 2 v 2d 6p z a 5j 2 16 3o 1g 1 1a i 1k 1z 5q 29 3 19 10 s k c 1 12 17 l 12 1w
+COUNTY ROAD 611|DAYTON|b6 2 ep 2 1a 1g 1c o 7 1x 8 r 2 t 3 10 5 2 1z z e 7 q b j d 2 10 9 17 y 10 1m 2 9 1r 56 c
+COUNTY ROAD 6111|DAYTON|7p 6 h 7 15 m 17 1o a 20 25 24 4t y 31 11 1b 6
+COUNTY ROAD 612|DAYTON|3h 61 r 2 2 2 1 1 1 q 2 1a 6 k y 12 i r 2 19 6 2 2 6 1 1p 1p 1g 10 2b 2a 2 1m 2 ej p 1k m 3u 1s 1m
+COUNTY ROAD 613|DAYTON|1m 12 k 1w 4 1i 2 l 11 13 4 1m m k t 1 f 5 3 h q 9 2 l 7 f 5 b i 1 1 i 6 f 4 5 8 9 f 4 6 a c 4 i 2y q 2 1 8 2 6 8 6 c a 3 f d 1 1 mj 1k 32 2 2 1u 4 10 k q 1y 1k 2 2
+COUNTY ROAD 614|DAYTON|1f 2f 2g c 12 10 k e o u 1o u i 2 8 1m 1 7 k 6 17 7 f p 1g 16 b r 2 3i u 12 1 15 28 2 2 2y 2 1e 22 59 1 4 4 4 11 p 1f 6 w 1k u
+COUNTY ROAD 615|DAYTON|6y 18 w c 1i 2c 1o 1n b 1s 1c l t 1 1d y 1c 1e 1d 1 a p 1 13 m e 1h z 8 d f m l 3 o m 3 l 9 a p 5 p v 2i 16 7 j u 16 16 w a 2 k 2 i 16 16 16 m k 16 e 5j 1 10 br v 2 8 2 g c 1q 1u 8 1g 14 8 c k a i g k 10 a q 8m bo
+COUNTY ROAD 621|DAYTON|c 12 10 12 2q s u s 2 2z 4y 61 3l cz e 2
+COUNTY ROAD 622|DAYTON|c 2t 2b q c a 1q 6 y 18 6f 3f 6f a 6 4 14 2i 82 1n 2 a 2 1 1 7 si a k 2i w q 3k 9 a 43 t 1co 3b h2
+COUNTY ROAD 623|DAYTON|b9 6e 1t 5 26 k 1n
+COUNTY ROAD 624|DAYTON|5o 5y 7l 1n z m 8 1 9 19 1 a 3n 10 ah 1s 1e 12 10 y 16 g 8q 3q 2s 2 1c u 1i g 1e 2u
+COUNTY ROAD 6241|DAYTON|4p 1c 6x
+COUNTY ROAD 6242|DAYTON|27 u u 10 g u 18 12 16 32 32 2 26 1k db 3
+COUNTY ROAD 6243|DAYTON|2e a p p d 5 6 9 3 u 3 25 3 17 a 3 1v 2 12 5 35 1b 19 1k f h 2c 2f i r 10 12
+COUNTY ROAD 6244|DAYTON|19 a 16 18 86 13 b
+COUNTY ROAD 6245|DAYTON|10 17 1j 4 4 g 1a 4 2
+COUNTY ROAD 631|DAYTON|x 3 e f 5 1c 7 3
+COUNTY ROAD 6310|DAYTON|1 18 v
+COUNTY ROAD 6311|DAYTON|5l 1 3 1 3 1 3 4 4 1 3 4 1 2 2 3 1 3 4 1 4 1zh
+COUNTY ROAD 632|DAYTON|k 25 z 1r l 9 u u u p 5 u 24 1i r 9 y s s s q n 25 3 10 11 9 19 1 18 7 t 29 49 18 1 17 3 19 3 18 1
+COUNTY ROAD 6321|DAYTON|t 1e 1 9 1
+COUNTY ROAD 6322|DAYTON|s i o
+COUNTY ROAD 6323|DAYTON|15 x 5 x 3 z 3 z 1 p l 7 m
+COUNTY ROAD 6324|DAYTON|1 1 8 7 d 5 p 1 r 1 f 7 1 2p b p x 7 p i 5 t h b p 1 9 a k k l 9 k k k j 1 k a k k k k k k k k k k k k k k j 1 k k j 1 k
+COUNTY ROAD 6324A|DAYTON|12 k 1 j 1 j 1 a 9 1 j 1
+COUNTY ROAD 6324B|DAYTON|2n j a 1 h d r 3
+COUNTY ROAD 632A|DAYTON|2c 1 1d 1 v 1
+COUNTY ROAD 632B|DAYTON|q 1k 1 1b 1
+COUNTY ROAD 633|DAYTON|g 4 f 12 q k v 5 y 3 5 3 f a c u q l f 1o d 5h q l 5 a
+COUNTY ROAD 6330|DAYTON|6f g 9 3e h 2m d f 1b 1n f
+COUNTY ROAD 6331|DAYTON|3m 34 2a 10 1c 1c z
+COUNTY ROAD 637|DAYTON|2d 2 d 10 7 8 6 j 7 3 5 1c
+COUNTY ROAD 638|DAYTON|8 s 7 l 1j e 8 l e t b 10 z d b 11 l 13 7 p 2 10 f a k m 2 j q 3 5 2b b 12 x 3 17 x t b l 1 p m y 4 r k b 9 1 2 1d l m 9 y x h 1o m 2 2 34 1k 10 1 1 2m s j k q u 1o 2 m 7 d 3 r 1 u 2 1 z 1 11 j e
+COUNTY ROAD 6381|DAYTON|1d 22 b 1
+COUNTY ROAD 6382|DAYTON|24 1 1 2 12 5 1
+COUNTY ROAD 6383|DAYTON|1g d u z h l s s i 3 6 16 1b 1 1 2f 2 y
+COUNTY ROAD 6384|DAYTON|m 2 g s 2k 2 1m m 8 8 e b j 1
+COUNTY ROAD 6385|DAYTON|r a 3 u d 2u 12
+COUNTY ROAD 6386|DAYTON|1w c e 7
+COUNTY ROAD 6387|DAYTON|1m 1
+COUNTY ROAD 6388|DAYTON|16 z 2 a 6 b 2m 1d 8
+COUNTY ROAD 639|DAYTON|128 2y l j n 2 1 3 c x 1j 2 7 e s 8 f q p h 2 2 12 2 2 1f 7 12 h 1x h 1b 1h n 1a 2 2 7 b 1x 1g 7 17 d 2k
+COUNTY ROAD 6391|DAYTON|p 12 1 t 7 t
+COUNTY ROAD 6392|DAYTON|s w u d f d
+COUNTY ROAD 6393|DAYTON|1j 9 2y 3i 1k
+COUNTY ROAD 640|DAYTON|c 3 2 1 1 1c 3l o j 8 1c 12 7 2o 14 2 1m 15 d p z 5 o 1 7 e 8
+COUNTY ROAD 6401|DAYTON|m j 1z l h 1 l b o u 5 f k 1 1a 1e c g 2 b w r 9
+COUNTY ROAD 6402|DAYTON|f p 7 2 d 11 c c n f d
+COUNTY ROAD 6403|DAYTON|2 6 6 s d v 5 1
+COUNTY ROAD 641|DAYTON|46 b a b 3 b 3 1c y 1i 12 1 1 x 1l 1 16 n o 1 g 7
+COUNTY ROAD 642|DAYTON|2r 12 14 s i o 1k 12 2i 9 n q 6 10 a h e h 3 m 5 2 e f 13 4 2 d 3 2 2 2 2 1 d 7 p 4 1 2 2 b g e 7n 2 6 2f 1 2s
+COUNTY ROAD 6421|DAYTON|1z 18 d 2 2 x g 1f 7 4
+COUNTY ROAD 6422|DAYTON|b w 11 j 1 1 z 9 1 t 5 5 2 9 3
+COUNTY ROAD 643|DAYTON|2 j r 12 i 1a i 11 12 3 t l e 1b n 7 c c 7 1i b 2r l 3 y a h b z h n 1 16 f b q d 18 x v t 1 1j
+COUNTY ROAD 6431|DAYTON|13 n b t 3 e 3
+COUNTY ROAD 644|DAYTON|c 6 47 6 14 7 12 4 2 c i 2 k e r y 2 d a c 14 7 x e 36
+COUNTY ROAD 645|DAYTON|55
+COUNTY ROAD 647|DAYTON|o y 1l k 1k 8 1m 30 e i 5 d 1r b 14 9 r 19 c 2 k o n n p
+COUNTY ROAD 6471|DAYTON|q y z 3 a x b 1r 1n 1 n n 2 2 7 38 15 1 14 9 5 7 k w p 9 1b w y c 27 7 v s 9 l b 2 p f
+COUNTY ROAD 6472|DAYTON|1o 1u 1 1j 1b 1 i p 1r
+COUNTY ROAD 6473|DAYTON|2k 1k 3e 1b 5 11 1t d 23 12 d 11 1 1n 14
+COUNTY ROAD 6474|DAYTON|r j f 1 1w f o 5 1 5 d c 3 1p 3 5 h m j 3 l o d 1w 2 v 9 18 1 9 z h 3 1c 7 h 5 k 1g v v 1f b 1f 5 a 1 1c 3 13 13 3 h 1 t 8 a m 15 b l n n l 5 1l 1k r b 13 12 h x d 7 19 1 d n
+COUNTY ROAD 6475|DAYTON|d 7 v p w 1 11 1 16 5 x j j r 7 r f j 9 a f r c m f f p 7 v s 7 r 5 k h 1 s b j a 9 1j 4e q v 3 h 5 5 a a 11 2 n d 7 v q 1j
+COUNTY ROAD 6476|DAYTON|2q 7 29 b q 16 7 4r
+COUNTY ROAD 6477|DAYTON|1l 3 3 v t b 1e k o 18 3 2 i h 3e
+COUNTY ROAD 6478|DAYTON|w 1a m d 13 16 p 1d a 2 m 7 5 15 u 16 y f b n 3 f 1b e
+COUNTY ROAD 6479|DAYTON|23 a 5 2 10 l d m 3 g 5 q a l f 1q h 25 1n e 9 7 f r d 9 x y r 1 2 o f d b n 17 7 y 3 9 7 e m 16 c e b z p 4 i 1 p f n g z 14 j a 9 13 r j h 18 b 1k d 18 t 6 14 9 11 g 12 n 12 x 5 u t j 10 y o
+COUNTY ROAD 648|DAYTON|2 5 4 4 2 14 l p 1t 15 f o 15 1f 2 a 3 1o 33 e 18 m 14 21 7 x j n q 2 5 1g 9 a d c 15 d a a 9 w
+COUNTY ROAD 6481|DAYTON|10 z 17 7 f l 11 e 8 c 4 1l 4 f 6 g 4 2 v f i 5 9 1x f b 2 a 1m 1e r y p e 3 b a q 9 6 m 9 k 4 4 1 f 9 1 d 27 13 b 3 3m q
+COUNTY ROAD 6482|DAYTON|17 e 1 16 d
+COUNTY ROAD 6483|DAYTON|b 18 7 x u 5
+COUNTY ROAD 6490|DAYTON|20 1q 16 e 1y p 17 o m 32 3e 1 l m 1o o q x x
+COUNTY ROAD 6491|DAYTON|3 1 7 7 f j z 2 11 i 2g w a m j d 18 c n 2 c 3
+COUNTY ROAD 6492|DAYTON|1g e 2r 18 1 17 i l 3 h f
+COUNTY ROAD 6493|DAYTON|1j 1 p 3 26 x r 3
+COUNTY ROAD 6494|DAYTON|94 3i 1f n 16 n 1i 3d 1q 9 29 1m 12 1c
+COUNTY ROAD 6496|DAYTON|u8 1l 2z 1c 14 k e 9 b 1o
+COUNTY ROAD 6497|DAYTON|25 2c g 6 g 13 7 b
+COUNTY ROAD 6498|DAYTON|p s u v r j 5 1v x
+COUNTY ROAD 6499|DAYTON|1b 3 2r h 17 u
+COUNTY ROAD 650|DAYTON|r k 35 34 1 1 2o a b 19 g 2 1a l 7 d 13 u u y 2a 2s 1d 7 8 r 9 r 14 v 1d 1 13 z c x 1
+COUNTY ROAD 6500|DAYTON|1a 1p 16 o 19 r x 3
+COUNTY ROAD 6501|DAYTON|3l 2 15 m 18 b k 15 w j 1x 1 2 3e t 9 10 z 3 a z 10 a 15
+COUNTY ROAD 6502 E|DAYTON|h j b d 4 3 d 9 b 4 17 u y d f s s 7 7 2 11 3 7 7 1 5 4 a p n 2y 1 1m 13
+COUNTY ROAD 6502 W|DAYTON|b f 9 2 r k k b 16 1 j 5 2 s 19 l k 1
+COUNTY ROAD 6503|DAYTON|23 9 z 2 5 5 11
+COUNTY ROAD 6504|DAYTON|28 t 1 c 5 17 4
+COUNTY ROAD 6505|DAYTON|1e 3
+COUNTY ROAD 6506|DAYTON|p 17 7 3 n
+COUNTY ROAD 6507|DAYTON|47 k
+COUNTY ROAD 6508|DAYTON|s 1n 1k 1u
+COUNTY ROAD 6509|DAYTON|1g 4z a 2q e
+COUNTY ROAD 6510|DAYTON|k 1o 13 x m 2 w j 3 7 b 19 q 1a 9 s 31 1n 2 n
+COUNTY ROAD 6511|DAYTON|c 2 i c m c 3t g d e 1u 1c 28 q 2 1q
+COUNTY ROAD 6512|DAYTON|3k 37 4 1x 16 2q 16 72 g 44 e 1y 1o k k u o 4s 2c a 3j
+COUNTY ROAD 6600|DAYTON|24 i i i i i i i i i i
+COUNTY ROAD 6604|DAYTON|a i i i i i i i i i i i i y i i 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 f 3 dj 4 4 4 4 3c 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 3 3 3 3 3 3 3 3 3 3 3
+COUNTY ROAD 6605|DAYTON|1q 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1
+COUNTY ROAD 6606|DAYTON|1p 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 9
+COUNTY ROAD 6607|DAYTON|a i i i i i i i i i i i i i a
+COUNTY ROAD 6609|DAYTON|d 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 i 1 h h 1 h 1 h 3 f i 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 i f 3 i 3 f 7 b 9 9 9 9 9 g 3 h 1 i 1 h 1 h 3 f 3 f 7 b 5 d 5 d 3 f 5 d 5 d 5 d 5 d 5 d 5 d 5 d 5 k 7 9 9 9 9 5 5 5
+COUNTY ROAD 661|DAYTON|h s u b 27 7 2 b 14 m 2 m e m 1k 16 m 2 2 u 2 10 1u u 5 5 6 4 a 8 5d 1f 1e 1g 3 n 2k 3u o 1w 2g l 8 s 2l 1k h 7 3m 1f 13 18 1 1l j u 7 1i d 2 c c a 13 z r k z 2 3 27 p 30
+COUNTY ROAD 6610|DAYTON|1r x 3 2 k 1 q 9 t 2 8 a 3 f f f n u 5 g 5 b 1 1e 1 4 w i 2 2 6 t 1f 1 j 4 9 1 c 13 x 1v 2 3 11 2 13 n
+COUNTY ROAD 6611|DAYTON|1h y h 2 5 2d f 2 13 23 3 v k 18 r k 19 j n 2 2 l 9 12 j l 3 a z 1 1 2 i 1
+COUNTY ROAD 66111|DAYTON|a 3 h 1 i h 1 f 2 1 h 1 h 1 h 1 h 1 h 1 i 1 h 1 h 1 h 1 i h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 i i i i i i i h 1 i 1 g 1 h 1 h 1 h 1 i 1 h 1 g 1 h 1 h 1 9 9 1 h 1 h 1 h 1 g 1 i e 1k4 2 2 2 2 2 2 2
+COUNTY ROAD 6612|DAYTON|p 1b 3 10 3 a 20 2 a c 1 t
+COUNTY ROAD 66121|DAYTON|z a a a a a a a a a a a a a a a a a k a a a a a a a a a a a a
+COUNTY ROAD 6613|DAYTON|l 1 a 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 b 6 1 h 1 h 1
+COUNTY ROAD 6614|DAYTON|n 1 a 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1
+COUNTY ROAD 6615|DAYTON|g 1 j 1 i 1 h 1 h 1 g 1 i 1 h 1 h 1 h 1 i i i i h 1 i 1 j 1
+COUNTY ROAD 6616|DAYTON|a4 1 a 1 9 3 7 9 1 a 1 9 1 9 1 9 1 9 9 1 a a
+COUNTY ROAD 6617|DAYTON|dp 2 a a a a
+COUNTY ROAD 6618|DAYTON|3d k k k k k i k k k k k k k k k k k k k a a k k k k
+COUNTY ROAD 662|DAYTON|c 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 1m 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1 h 1
+COUNTY ROAD 667|DAYTON|5g 1s k 2 2 1 g 1b 1 1e
+COUNTY ROAD 668|DAYTON|q o 1a 5 o a d q 1e 1 2 2 o p 1c 2 1i d g 5 1a 1h b y 5 5 2m 2 2 5 14 r x d f h p
+COUNTY ROAD 6681|DAYTON|3n 2 a h k 14 15 2m p 6a g 1u
+COUNTY ROAD 6681A|DAYTON|gj f 1
+COUNTY ROAD 6682|DAYTON|r y 1m 2 10 1c 1a w
+COUNTY ROAD 676|DAYTON|40 k s i 34 1l 10 n 2 3 7 q 2f 2 14 k l 3v 4 4 2 6 e 2 1n h 2 3 h 1 r f o 1e 3 q 2 r 1 n j 3 u o 1 t 9 h e p 1 r 5 m l 5 4 7 2 x 5 17 14 4 1 i g 2 q k c 12 i k l l k 8 a k d 1h 4 t 18 7 2 4 7 3 w 2q 2 1k 4 9 2 8 13 c 2 a f p 3 j 33 24 19 1 q 9 a j o x m 1f y 7 w w 1 5 6 18 i k i i 1i o u 1o 32
+COUNTY ROAD 6763|DAYTON|1h 11 q p 1 h 18 1 17 9 t 7 r i 5 1i 3 h 7 9 11 a 1 5 b 5 q n 2 h j g m 3 z 2 b 1b 9 f 6 w 2 2c 2 1 u q b s 1 19 5 y e h f 1c p o 11 1 l h q h v 5 y w 10 j a 3 2a j h l g 1f b v l 1h c e a 1a e 7 l 3 10 3 6 o 5 1c b 1c
+COUNTY ROAD 67631|DAYTON|23 q s 28 d f u 3 r 2 q
+COUNTY ROAD 67632|DAYTON|h 7 n j 5 8 j d h 19 j b l b y 1r 18 3 w e 7 7 9 5 s
+COUNTY ROAD 67633|DAYTON|6 i v w j
+COUNTY ROAD 67634|DAYTON|e s 2 l 7 o 1 t 3 p 3 p 7 p s 12 9 l n 9 o c 5 t 2 c 7 9 5
+COUNTY ROAD 67635|DAYTON|k v 1 r 1 8 j 1 r 1 q 1 s 7 l b r
+COUNTY ROAD 6767|DAYTON|i s 9
+COUNTY ROAD 6768|DAYTON|p i 1 2 8 i 6 1c u j 4 8 2 7 1 2b a 12 u k h 3 p 7 b m 1 f 5 i 7 b l l 2 7 n 5 d o 2 6 3 w 1k 1n 7 9 b s n 3 13 1e 1 1 s b 9 14 f k 1
+COUNTY ROAD 6769|DAYTON|2s d s k d f x d h 5 1 4 12 5 q k s b 15 3 8 a p 3 1g z 1 c 1 7 b s e f 2 i i 1 z 1 a 1q n j i 1a b 13 6 1m m 15 4 3 z r h 2 6
+COUNTY ROAD 677|DAYTON|s 2 14 2 g 1a e q 2 2 1o 2 10 c e 16 2 2 i 1c 2w 1w 20
+COUNTY ROAD 6773|DAYTON|o y e 6 a 32 4 d
+COUNTY ROAD 6774|DAYTON|o 1 x 2k 6 8 19
+COUNTY ROAD 678|DAYTON|o3 49 r a a 6 k 6 i a o 2 4k 1s u 8 b 9 6 y g u u 1s 28 20 2 1y 2 26 1c a 22
+COUNTY ROAD 680|DAYTON|3y
+COUNTY ROAD 682|DAYTON|80 e q 2 2
+COUNTY ROAD 685|DAYTON|1q 44 5 z 2 d u a 1p q z d 4 1c n 6 o 5 g e f k 5 w 8 7 3 a j a 11 p y q 4 5 1 5 3a 4 7 3 3 1s 1a 5 4 50 1
+COUNTY ROAD 688|DAYTON|6 b 1 2a 9 g i y e 6 j 1 c d 5 1j i 7 q 2 h n 14 2 f 2 17 8 e 1 3 l i 2 5 s f 2 8 t c q d t e
+COUNTY ROAD 6881 N|DAYTON|1e 5 u k h 2 l 1e 3 s f a 3 u u 1 i 8 e 5 1a a 1 b 4 c k d d u k j 2 g b c 1g 9 3m u 5 2
+COUNTY ROAD 6881 S|DAYTON|f 1e 3 n r 1j 9 e h 8 1 k
+CRESCENT|DAYTON|e0 3
+CROSS GABLE LN|DAYTON|5l 1 3 1 3 1 3 1 3 1 3 1 3 1 4 3 1 3 1 7 1 3 1 4 4
+CRYSTAL LN|DAYTON|37
+CULBERSON MEADOWS DR|DAYTON|175 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 4
+CYPRESS LN|DAYTON|qg k k j 1 j 1 j k 1 k j 1 k k k k k k k k j 1 j 1 j 1 k fv 1 1 1 1 1 1 1 1 1 1 1 2
+DALE ST|DAYTON|b 1 c h h 3 1h j 7 s 3 i
+DALHART|DAYTON|1be 2o 4 2 2k 4 4 4
+DALLAS MEADOWS DR|DAYTON|7x 10 4 1 3 1 3 1 3 1 3 1 3 1 3 5 3 1 3 1 3 1 3 1 3 1 3 1 3 4
+DANIELLE ST|DAYTON|go 1 1 1 1 2 2 2 2 2 2
+DANIELS LAKE LN|DAYTON|i2 4 1 3 1 3 1 3 1 3 1 a 1 3 1 3 1 3 1 3 1 4
+DANNY LN|DAYTON|3pe 1 2 1 3 1
+DAY LILY LN|DAYTON|1h 5 k
+DAY STATION DR|DAYTON|fb 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 4 7 1 3 1 3 1 3 1 3 1 3 1
+DELAWARE DR|DAYTON|15p 4 4 4 4 3k 4 4 4
+DEPOT ST|DAYTON|8f 2 2 4
+DEVER RD|DAYTON|wy 3c 1 1r
+DIAMOND CT|DAYTON|912 1 3 1 3 1 3 1 3 1 3 1 3 1 4
+DIEZ VISTAS LN|DAYTON|2nv 6 8 a 8 a 4 4
+DOGWOOD CIR|DAYTON|ahv 3 1 3 1 3 1 4
+DOROTHY DR|DAYTON|2s 1 1 1 1 1 1 1 1 1 1
+DRY CHERRY LN|DAYTON|1ff 1 3 1 3 1 3 1 3 1 3 1 3 1 3
+DUNLO|DAYTON|b8
+E AUSTIN ST|DAYTON|5l 1 6
+E BARROW ST|DAYTON|2z 1
+E CLAYTON ST|DAYTON|2w 2 2n 2z 2p 9 2g 2t 1 1 b0 8b 2z 2 2 hm
+E HERITAGE DR|DAYTON|1uy 4 4 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4
+E HOUSTON AVE|DAYTON|2x 2 2n 5 2u 2n 2 2q 2 4 2 4 2 4 2 26 5d 2 1 2 2
+E KAY ST|DAYTON|2t 4 1 2n 1 1 2 7 2i 1 2 1 2 1 2k 1 1 1 1 1
+E LAWRENCE|DAYTON|2u 8 2m 4 2 2 2m 2 1 1 5a
+E LINNEY|DAYTON|2u 2q 2 3 2p 4 2o 2 1 1 3 1 7 2g 2 4
+E PEACH CREEK DR|DAYTON|1b9 f 2 4 4 4 4 4 4 4 4 4 4 4 4 4
+E RIVERSIDE CIR|DAYTON|1id 4 4 4
+E SHEPARD DR|DAYTON|12a 4 4 3 1 4 8 4 4 4 4 4 4
+E US 90 W|DAYTON|7by
+E WARING ST|DAYTON|2x 3 3 1 2i 3 2 3 2m 2 2 2 2j 3 1 1 1 1 1 1 2r 2j 2 2 2 2 2 2 2 2i
+E YOUNG ST|DAYTON|2s 1 1 2 5k 2 1 2 2k 2 1 1 2 1 1 2k 1 1 2 2 2 2k 1 1 2 2 2 2r 2 1 2 1 8 1c j c 2 2
+EAGLE DR|DAYTON|aij 4
+EAGLE POINTE DR|DAYTON|9j5 2f a
+EAGLE RIDGE DR|DAYTON|8yu 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 4 23 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 1z 1 3 1 3 1 3 2
+EASTWOOD LN|DAYTON|ge
+EDGAR|DAYTON|e2 2o 1 2 2 2 1 2p
+EDWARDS|DAYTON|2p9 2 1 5 2l 5
+ELAINE|DAYTON|s2 2u
+ELLA DR|DAYTON|2s 2 2 2 2 2 2 2 2 2 1 1 1 1 1
+EMERALD LAKE TRL|DAYTON|1jr 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 3 1 4 3 1 4 3 1 8 3 1 4 3 1 3 1 3 1 4 4 4 3 1 3 1 3 1 3 1 3 4 1 3 c 4 1 3 1
+EMERALD LN|DAYTON|9nm
+EMERSYNS VILLAGE LN|DAYTON|1tl 4 4 4 4 4 4
+ENCHANTED LN|DAYTON|o 2 3 2 2
+ENTZMINGER ST|DAYTON|5k
+ERIN LN|DAYTON|9vm 1 3 1 2 5 4 2c 1 7 c 1 4
+ESCONDIDO DR|DAYTON|gp 4 4 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3
+ESTELLE CT|DAYTON|5m 3 1 3 1
+ESTHER|DAYTON|gx 1 2j 5 1
+EVELYN|DAYTON|mu 2
+FALLBROOK CIR|DAYTON|af3 3 1 3 1 3 1 3 1 3 1
+FARM TO MARKET 1008|DAYTON|d 3a 1w 9e 15g 2u j 1z 1 18 2 m g 10 k 15 h 14 f p 1 3n 1c 4 1b r t 1m 1f 10 z 2 1 4 3 8 a 32 11 1 2c s u 2b 1k 1 s 7 8 c x n 5 1k k 9 a 8 11 1 1j 1z s a e 3 d f t 1k 1g 8d 4r 18 s 15 1v w d p 1a 3h 34 1p 36 2k y 5 2 7 2 c z s n x e 9 1b 3 1q 2c 16 16 4z u 2 f 14 c 15 1v 2 t n 25 15 a h h 22 2 l 1k 10 1f 2s a a2 10 m w 2y o 22 2 i 3 e b 2 3 4 2m 1k 7 4i s 2 1k 1i 2 12 4 18 3 i 2 x 2 57 r 1i u i1 1n f 2s 2v 1e 1o 14 y3 91 2 1e x 7 n r 1c 5j a 1s 1y 48 2d a a r 17 10 1o 1u f 2 d w 10 a l 1t 2 m 8 r 2 17 g v 17 3 b j w 1a 1y 4 9 1 3 3 2h cf 1m 30 39 n 16 hs 1y 1h 2 z 2j 12 h c 6 9 t 18 t a 5 f q 3 18 18 y 18 7 11 24 2 a 29 a r 5 6 m 2m 2 k 1g 2u 2 1h x 1h 14 19 n 1e
+FARM TO MARKET 1409|DAYTON|1cp eq 20 1e p 5 a f 5 1 e 8 8 t 3 k o y 27 2 j 2u 1n 1 2 2 3 5 1b 1 2 z 3 2 a 8 m 26 p 2 3b 38 2g d4 i b 1q 36 a 2c 1 o 10 12 2 5 i 28 2w 2o 2 22 2 k i 6 5k 23 2 d k k 2y 17 2i 21 9 1 o y 2g 2 w 42 39 s 1f 3d a x j d 7 1 n 7 n w 2 29 7 2 k f 5 5 5 2x 3 i s m f f 8x 1f 2 2 r 2c 1x 1c 2 11 j 12 17 1 2 2v a ac 1b 1n 3 h a i 6d 28 4g l 1i a a a f s l y p n x b 9 s 1 1 g c e o n 2 1f 4a 1j 1j h 3 d 4 g h 1z 2c 44 16 26 a 17 4k 1 1d 1o m b 1 1 k 1u a 10 g 8 4g 1 d c 2 w y 2 y o a 4k 1 25 l h 1g e g 18 e 1e 1q x 3 r 5 2d 5 14 c 6 2 2l 4c b j 1u a 3 7 2 8 b 2 2 5 1 j 7 d 1q k 1 12 2c 1 4 i 3 8 1 p 2 b 7 f 5 i 3 8 3
+FARM TO MARKET 1413|DAYTON|50 2w m i 1i i 2 y i 2 2 2 a 2 7 b w m 2 g a 8 m 10 i go 62 2i 32 1a 1c 4q 28 16 1k 14 10 1g 2s 14 14 14 1 13 14 14 5 z 12 y y t 7 12 1a l 1h h f m 16 1b 24 14 4c 35 1o 124 1e 2i 28 6 4 1e 2 4m ut
+FARM TO MARKET 1960|DAYTON|xk 20 4a 2 2 2 4 2 2 3y e1 43 8 w 8 a 2 2 w 2 2g 19 3 d d d q f l d 2z 1 2 h f 2 n 9 2 e w h c 2 m 1 2 5 k 1 m 1 p 6 1 6 4 g o h 11 4 16 o 39 12 c 12 b d 13 9 1f 4 c 2 1v 1n 8 12 26 2 18 1s 1p h u n k w j p 1w s 1f 15 11 h n 14 4c q 2 2 1i u d 2 j 2 q 1 1l 3b 2 3 5 u q a 12 1s 2 8 85 1e 2s t 1c 9 12 d q 4 2s 7 f z 3 k 1w c w 2p 2 il 2 9 f 2 2 2 q 3x 2l b9 3d a 4 u 1o 5x h 5 1 2 i 14 i c v 1u 1m u 3 f 5 14 p 1 2 v 16 o 1 5 2v 1r 4 s w 6 z u j eg q 34 2 2 o s 9 36 2 16 27 6w k 3q 1a 4 2 x 1j 2 6 2 2 38 k k o 2 2c 10 k 10 u k 2 o i o 2 s
+FARM TO MARKET 2797|DAYTON|j s b 10 2u 21 e 2j s 19 8 v j q b h 5 6 c 23 p 2c e 9l 1i 26 r 29 30 b 1k 2q m 6 1k 2c f 2g 1v 1t 8 2c 3 a 17 s s 36 1k g
+FARM TO MARKET 686|DAYTON|5o 6v 2b 1z d 7 16 1c 4 a 8 s 8 2 3j 2 2j 1e 4 6 2 4 2 4 4 4 6 1s 4q c 7 1 a 6 4 b d 7 m l 9 1 2 j 3h c i a 7e bn 1 e b z 18 a a 1u r 1r 42 k 14 1c9 12 4 o e4 k 2g u cs 1d 6t 2 b7 a a 1d 1j g 27 2 5e 2 k 3n 2 3v 6f b1 42 e 34 2 e 2 q 2 18 t8 1o x 1 u 12 u 1s w 7 p 9 3 16 f 5 2x k k 1e k k 24 5 2t 3n c8 c 7y 2o f7 10 7 g r 9 15 44 9 9 1x
+FAY CT|DAYTON|dw 1 1 1 1 1 1 1 1 1 1
+FIELDS FOREST LN|DAYTON|b6 1 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1
+FIG SPRINGS LN|DAYTON|2uz 4 1 7 5 5 5 5 5 3 7 6 e 1 9 1 a 1 9 1 7 5 1 4 1 6
+FISHERMANS DR|DAYTON|23 l7
+FLAGSTONE CT|DAYTON|b4 1 1 1 1 1 1 1 1 1 1 1 2
+FLOWERS|DAYTON|2w 1 1 4 1 2n 1 1 1 2 5a 1 1 1 19 4
+FM 1409|DAYTON|9qs 2a 2 2 1 1 4 2 2 2 1 1 2 1 27 2r 5 4 u 6 1v 3 1 1 1 1 2 2 4 6 21 4 n 1o b 2 5 3 1 1 5 21 1 6a 1y 2s 12 2 3 20 j
+FORD AVE|DAYTON|b7 2 2 2 2k 2 2 2 2 2k 2 2 2 2 s 1s 4 2 2 2k 2 2 2 2 2k 2 2 2 2 2 2 2 2 2 g 1u 2 2 2x 7x 6 4 2 2n 24
+FORDLAND ESTATES DR|DAYTON|2i 2 1 1 1 1 1 1 1 1
+FRIERY|DAYTON|b8 8 2 2 2d 1 1 1 1 1 2 1 2 2
+GARNET LN|DAYTON|9ki 4 1 3 1 3 1 3 1 2b 1 3 1 3 1 3 1
+GATEWOOD DR|DAYTON|9ey 4 4 4 1 3 1 3 1 4 24 3 1 3 1 3 1 3 1 3 1 27 4 1 3 1 3 1 3 1 3 1 3 1
+GAYLOR MANOR LN|DAYTON|he 4 4 4 4 4
+GEORGIA ST|DAYTON|2o 2
+GERANIUM LN|DAYTON|10 1g s m
+GINSENG|DAYTON|k 6 1
+GLACIER GORGE TRL|DAYTON|1e2 4 4 4 4 4 4 4 4 4 4 3 1 3 1 3 1 3 1 3 1 3 1 7 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 4 4 5 4 4 1 3 4 8 4 1 3 4 1 3 1
+GLASGOW DR|DAYTON|a6r 4 4 4 3 1 3 1
+GLASS|DAYTON|jv 1 2
+GLENDALE|DAYTON|s0 8 2 2 2 2 4y 1 3 2 2 2
+GLENDALE CIR|DAYTON|a 5 5 5 5 7 5 5 5 3 4 2 2 a 8 a c 8 6 2 3 3 6 1 9 1 8 3 6 3 1
+GLENWOOD LN|DAYTON|a5
+GOOSE CREEK|DAYTON|2s
+GRAYWOOD GROVE LN|DAYTON|15o 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+GREEN BRIER|DAYTON|o
+GREEN OAK DR|DAYTON|11 a 5
+GREEN RD|DAYTON|13
+HACKBERRY DR|DAYTON|5
+HAMILTON PL|DAYTON|r 1p
+HARLANDALE LN|DAYTON|l5 4 4 4 4
+HARMON AVE|DAYTON|2x 3 2l 1 2 1
+HARMON ESTATE RD|DAYTON|af0 1
+HATCHERVILLE RD|DAYTON|be2
+HAVERFORD LN|DAYTON|xc 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+HAZEL|DAYTON|5s 2 2k 2
+HICKORY|DAYTON|2 1 1 1 1 2 1 1
+HIDDEN OAKS DR|DAYTON|d2o 2 2 2
+HILL|DAYTON|5q 2 2
+HILL ST|DAYTON|8h 5k 2n 2 1 2 3 1 2k
+HILLCREST|DAYTON|1 1 1 1 1 1 1 1 1 1 2 1 1 3 2 1 1 1 2 5 1 1 1 1 2 1 1 1 1
+HILLSIDE DR|DAYTON|dx0
+HOLBROOK|DAYTON|1jr 1 1 1 2i 1 2 1 1 5 2j 7 1 2n 3 1 2 2m 1 2
+HOLITZKE|DAYTON|2v 2u 2 1 3 2 1
+HOLLY CIR|DAYTON|1fy 2 2 2 2 2
+HOLMES|DAYTON|me 2 2m
+HONEY SPRINGS CT|DAYTON|2t 1 3 1 3 1 4 6 4
+HOPE|DAYTON|8n 5b 2 4 2k 1 4 5i
+HORSESHOE MEADOWS LN|DAYTON|2gx a 3 9 1 b 1 9 3 c 3 7 3 9 3 9 3 9 3 9 1 9 1 b 5 7 5 c a 6 4
+HUNNICUTT|DAYTON|2p9 2x
+HUNTERS RANCH WAY|DAYTON|8m 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+HYSSOP|DAYTON|p w
+ICE SHORE TRL|DAYTON|6f 4 4 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 3 1 3 1 3 1 3 1 3 1 3 4 8 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 4 4 4 4 4 4
+IH 10|DAYTON|dmf
+IMPERIAL RANCH WAY|DAYTON|tr u a 1 8 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 a a 9 k 1 a 9 1 9 1 9 1 9 1 9 a 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 a 9 1 a 9 1 9 1 a a a a
+INDIAN RIDGE DR|DAYTON|9vm 1 3 1 4 3 4 2c 1 3 1 3 1 3 1 3 1 3 1 27 1 3 1 4 3 1 3 1 2f 1 7 4 1 2b 1 3 1 4 3 1 3 1 4 27 4 1 3 1 4 1
+IRON ORE RD|DAYTON|1 26
+JAMISON ST|DAYTON|9 7 dn 1 2
+JESSICA DR|DAYTON|2i 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+JIM BRANCH|DAYTON|byk i 6 24 2s e 2e
+JOE POOL LN|DAYTON|19l j 1 3 1 4
+JOHNSON ST|DAYTON|dx 2 1 1 1 1 1 1 1 1 1 1 1 1 1 2
+JUANITA|DAYTON|1jl 2 4 1 1 1 2 1 1 5b 2n 2 2 4 7 2
+KENNEDY VIEW DR|DAYTON|el 4 4 1 3 1 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 4 a 4 1 3 1 3 1 3 1 3 4 4
+KERR|DAYTON|e0 2 3 2q 1 2u
+KINDT DR|DAYTON|2be 3 3 2l 2 1 1 3 3 57
+KINGS POINT DR|DAYTON|8ni 1 3 1 3 4 1 7 1 1v 1 7 1 7 1 7 1 23 1 7 1 7 1 7 1 23 1 7 1 7 1 7 1 23 1 7 1 7 1 7 1 23 8 k
+KLEMP|DAYTON|d4 s 4 q u t 51 1j 5
+KNIGHTS BAYOU DR|DAYTON|b 4 4 4 4 4 4 8 1 3 1 3 1 3 4 4 4 4 4 2 4 4 4 4 8 4 4 1 3 1 3 3 1 3 1 3
+KUBES CROSSING LN|DAYTON|2c 5 1 v 7 c d p 7 f h f h 5 k 3 1
+KUBES RANCH LN|DAYTON|2d 17 1 z f l 1 w b b h 3
+KUDZA|DAYTON|r 1j 3
+LACOUR|DAYTON|dy 2 56
+LADD|DAYTON|dx 1 1 3 1 1 1 1 1
+LAIRD ST|DAYTON|1rz 5
+LAKE BRYAN DR|DAYTON|209 4 4 1 3 1 3 1 3 4 1 3 4 1 3 4 1 3 4 4 1 3 4 1 3 1 3 1
+LAKE ST|DAYTON|1z a k q t v 1w
+LAKESIDE ST|DAYTON|2 3f
+LAKEVIEW DR|DAYTON|5t
+LAMPASAS TRL|DAYTON|b4 4 1 3 1 3 1 3 1 3 1 3 1 3 4 8 4 4 1 3 1 3 1 3 1 3 1 3 1 3 4
+LANCASTER CT|DAYTON|2t 1 3 1 3 1 3 1 3 1 3 4
+LARSON|DAYTON|8e 2 1 5 1 2f 3 4
+LAVACA LN|DAYTON|7g 6m
+LAWRENCE|DAYTON|13 v 77
+LEON WAY|DAYTON|1f 3 1 3 1 3 1 3 1 4 3 1 3 1 3 1 3 1
+LIBERTY HOLLOW LN|DAYTON|20 e
+LIBERTY TRAILS DR|DAYTON|zh
+LIGHTNING BOLT LN|DAYTON|5k a a
+LILLARD LN|DAYTON|as4 9 4 3 1 4 6 1 1 d
+LINNEY CREEK|DAYTON|3 5 1 2 h 2
+LISA LN|DAYTON|8d 2 1 1 2 1 1 1 1 1 2 5 1 1 1 2 1 1 1 1g3 1
+LITTLE JOHN LN|DAYTON|k 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+LIVE OAK LN|DAYTON|3uz 4 4 60f 1 3 1 3 1 3 1 3 1 2b 1 3 1 3 4 1 3 1 2b 4 4 3 1 4 1 2b 1 3 3 1 4 1 3 5
+LLANO TRL|DAYTON|rs 1 3 1 3 1 3 1 4 4 4 3 1 3 1 3 1 3 6 1 3 1 3 1 3
+LONG BRANCH DR|DAYTON|8c a a a k 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9 a a a a a a a a a a
+LOVERS LN|DAYTON|1 2 2 dr 2 2 2 2 2 2 2 2 1 1 1 1 2 2 2 1w
+LOWE|DAYTON|e4 1 2n 2 2o 2 2p 4 1 2 2s 1 2
+LUKE AVE|DAYTON|h8 2 i 1r 2 5 2j 2 2q 1 1 2 1 1 1 4 59 2s
+M COUNTY ROAD 479|DAYTON|8n
+M ROLKE RD|DAYTON|8d
+M ST HIGHWAY 146 S|DAYTON|1i9 38t 50r
+MAGNOLIA CIR|DAYTON|1iq 2 2 2 2 2
+MAGNOLIA LN|DAYTON|3s5 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 3 1p 1 3 1 3 1 3 1 3 1 3 1 3 1 3 68h 1 3 2i z
+MANDARIN|DAYTON|3o j d
+MANOR ST|DAYTON|1jo 1 1 2
+MAPLE DR|DAYTON|a4b c c 1r 1 b 1 b 1 23 1 b 1 c
+MAPLEWOOD|DAYTON|2x 2 1 1 1 1 2
+MAPLEWOOD LN|DAYTON|3vb 4 4 603 1 4 3 1 3 1 2f 1 3 1 3 1 3 1 3 1 2b 1 3 1 3 1 4 3 1 3 1 27 1 3 1 3 1 3 1 3 1 3
+MARBLEHEAD ST|DAYTON|8i 4 3 2 1 2j 2l 2 1 1 2 3 1 1 2i 1 1 1 4 1
+MARION PLACE DR|DAYTON|jg a a a 1 9 1 9 1 9 1 9 1 9 1 6 4 1 3 1 4
+MARTIN|DAYTON|1d 7 r
+MARYMERE FALLS DR|DAYTON|1jw 1 3 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1
+MASON DR|DAYTON|2s 1 1 1 1 1 1 1 1 1
+MAYER LN|DAYTON|9sy 4 8 8 4 1 4 4 4
+MAYSVILLE RD|DAYTON|b4
+MCBRIDE|DAYTON|2mg 2 2 4 2z 19 15 2
+MEADOW LN|DAYTON|sh 5 5 5 5 5 5 2x 5 5 5 5 5 5 5 5 a a 5
+MEADOWS TRL|DAYTON|7u
+MERRITT|DAYTON|30 4 2k 1 1 1 1 2 2k 2 2 2t 2 2d 1 2
+MESQUITE TRL|DAYTON|18q a a a a a a a a a a a a a a a a a a a
+MILLICAN DR|DAYTON|1rx 1 3 1 3 1 3 4 4 4 1 3 1 4 3 1 3 1 3 1 3 1 3 1 3 1 3
+MILLPOINTE LN|DAYTON|xc 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+MILO ST|DAYTON|2s 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1u 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+MINNIE DR|DAYTON|2i 1 1 1 1 2 2 2
+MITCHELL ST|DAYTON|1e 21 2 14 3 3d 1 6 2 m 2s
+MOCKINGBIRD LN|DAYTON|1 1 g 1 1 1 1 1 24 2 2
+MOLLER|DAYTON|rt 2 2 1
+MORGANITE CT|DAYTON|9qa 1 4 4 4 4 3 1 3 1 3 1 3 1
+MOSCHATEL|DAYTON|13
+MOSS ROCK CT|DAYTON|b4 1 1 1 1 1 1 1 1 1
+MOUNT SCENERY LN|DAYTON|2oa a a a a a 8 a 9 1 8 3 7 3 5 7 3 7 3 7 1 a a
+MULBERRY DR|DAYTON|96m 4 1 3 1 3 1 3 4 4
+MULBERRY LN|DAYTON|kv k k 14 k k k 14 k k k k k k k k k k k k k k k k k k k k k 1 j 1 j 1 j 1 j 1 k k
+MUSIC ROW|DAYTON|d2k c 4 1
+MYRA LN|DAYTON|d 1 1 u 4 10 i
+N CAPE CREEK DR|DAYTON|1gu 3 1 4 3 1 4
+N CHURCH ST|DAYTON|5m 2 2q 2 5i 2 2 5m 2l 5 2n
+N CLEVELAND ST|DAYTON|dx 1 2y 2w 2 2i 1 2q 2q 1 1 2s 1 2 2r 1 2 1 2n 2p 3 1 1 2 2k 2y 2q 2x 2k 2 1 1 2o 1 2 2 2 5j 2m 2 3 5e 6y 1p 1 3s 46 2u 1 48 2 3r 37 2 5x u 14 j 2q 2 2 c2 19 mi 14 58 1 1 v4
+N COLBERT ST|DAYTON|8e 3 2 jj a 5 5 5 5 5 5 5 5 a a a a a a a a a a 5 5 5 5 5 5 5 5 5 a a
+N HERITAGE DR|DAYTON|1we 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 3 1 3 1 4 4
+N MAIN ST|DAYTON|2y 2 3 2m 7 2l 1 1 6 2h 2r 4 3 2 2j 1 4 3 2l 4 1 2n 2 1 1 1 2m 1 2s 3 2 2n 1 2 1 1 2 2k 3 2 1 2m 3 2 1 1 2 2j 1 1 1 1
+N PEACH CREEK DR|DAYTON|1di 4 3 1 3 1 3 1 3 4 4 4 4
+N POST OAK CIR|DAYTON|1qx 4 4 4 4 4 4 4
+N PRAIRIE ST|DAYTON|5l 1 3 dx 5e 3 3
+N RIVERSIDE CIR|DAYTON|1h1 4 1 3 3 1 3 1 3 1 4 4 4 4
+N SH 146|DAYTON|a1g 8 2a j 8 e3 6 5i 4 2 7g 6 r 8 2 1s
+N SHEPARD DR|DAYTON|vx 1 4 3 1 3 1 3 1 3 1 3 1 3 1 4 4 3 1 3 1 3 4 4 1 3 1 3 1 3 1 3 1 4
+N WINFREE ST|DAYTON|5k 1 1 2y 5k 1 2l 2 2p 1 3 2n 2 1 2v 2n 2 2x 2k 2 7 2n 5k 1 4 2 82 2r 3 4 4 2i 2 5f 3 1 3 2u 2 5d 1 2q 7 2r 2l 4 1 3 2u 2j 1 1 2 2 2 3 2i 4 6 2i 1 2 5i 3 2 x 1p 8 5d h 2 gc
+NANCY|DAYTON|bb 2t 1 1
+NE CLAYTON ST|DAYTON|1b9 7m 2x 1o
+NECHES LN|DAYTON|p0 4 4 4 4 4 4 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 3
+NIGHT SHADE LN|DAYTON|49
+NUECES DR|DAYTON|55
+NUECES LN|DAYTON|k2 2 1 3 1 3 1 4
+OAK CHASE CT|DAYTON|dw 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2
+OAK FOREST LN|DAYTON|akq 8 1 7 2c 2a m
+OAK FOREST TRL|DAYTON|g 1m o k 5 h 1b
+OAK ST|DAYTON|2t 2r 2 2 1 1 1 1 1 1 1
+OAKDALE|DAYTON|30 1 1 1 1 2 58 2 2 2 2 2 2 2 2 2 84
+OAKHURST DR|DAYTON|sq 4 4 3 1 3 1 3 1 3 1 3 1 3 c 1 3 1 3 1 3 1 3 1 3 1 4
+OAKWOOD DR|DAYTON|913 4 4 3 1 3 1 3 1 3 1 4 1z 1 3 1 3 1
+OBSIDIAN LN|DAYTON|93z 4 4 4 4 4 4 20 4 4 4 4 4 4 4 3 1w 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 1v 1 3 1 3 1 3 1 3 1 4 4 3 1 3 1 4 4
+OLD ATASCOCITA RD|DAYTON|4b 3qg 6 10 i 24 e g w w z3
+OLD FASHION CIR|DAYTON|8q2 4 4 1 3 1 3 1 3 24 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 24 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 28 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 3 20 4 4 1 3 1 3 1 3 4 24 1 3 1 3 1 3 1 3 1 3 28 1 3 1 3 1 3 1 3 1 4 27 1 3 1 3 1 3 1 3 1 3 1 3 1 3 20 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 1 3 1 3 1 3 1 3 1 3 24 1 3 1 3 1 3 1 3 1 3 1 3 1 23 1 3 4
+ORANGE BLOSSOM CT|DAYTON|2u 4 3 1 4
+ORCHIS RD|DAYTON|2w 1 2 e
+OWENS PL|DAYTON|a9i 1 3 1 3 1 3 1 3 1
+PALMER BAYOU CT|DAYTON|2t 1 3 1 3 1 3 1 6
+PALUXY WAY|DAYTON|l 1 2 1 3 1 3 1 3 1 3
+PARK PL|DAYTON|k 1 1 b
+PAUL AVE|DAYTON|3o b 2f
+PEARL|DAYTON|1jm 1 3 1 1 1 4 59 1 1 2
+PEARL LN|DAYTON|96u 4 4 4 4
+PEBBLE DR|DAYTON|b4 2 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+PECAN CHASE CT|DAYTON|8c 1 1 1 1 1 1 1 1
+PECAN LN|DAYTON|1 5 2 2 e j 2 2 2 2 2 2 4 2 3np 1 3 4 4 1 2 1 1 3 1 4
+PERRY LN|DAYTON|l 1a 2 2
+PINE NEEDLE DR|DAYTON|40u c 24 c c
+PINE PL|DAYTON|2t 2 1 1 1 2 1 1 2j 1 1 1 1 2
+PINE ST|DAYTON|2t 1 1 2 1 2n 1 1 1 2 1
+PINE TREE LN|DAYTON|akm 4 8 1 7 2d
+POINT LOOKOUT DR|DAYTON|xc 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+PRAIRIE ST|DAYTON|2u
+PRATER|DAYTON|sw k cf 2o 2 2s 2
+PRISON RD|DAYTON|i8
+PRIVATE ROAD 100801|DAYTON|3y 4 4
+PRIVATE ROAD 100802|DAYTON|67 g k
+PRIVATE ROAD 100803|DAYTON|sf 4w
+PRIVATE ROAD 100804|DAYTON|3n 16
+PRIVATE ROAD 140901|DAYTON|ci
+PRIVATE ROAD 140902|DAYTON|1un
+PRIVATE ROAD 140903|DAYTON|42 1a 12 y 12
+PRIVATE ROAD 141301|DAYTON|3j 1 p 1
+PRIVATE ROAD 14604|DAYTON|6n
+PRIVATE ROAD 196001|DAYTON|4l b 7 a
+PRIVATE ROAD 231501|DAYTON|eo 6e t l 22 1x h 30 5 2v h 2j d 1u 1
+PRIVATE ROAD 2317 1|DAYTON|8 w
+PRIVATE ROAD 232801|DAYTON|8a 1 3
+PRIVATE ROAD 2330|DAYTON|24 59
+PRIVATE ROAD 2335|DAYTON|u 1k o 1 c a 3q 9 9 1 9 u 3
+PRIVATE ROAD 279701|DAYTON|3e l 7 s 7 g b b j a 1 9 7 a
+PRIVATE ROAD 3001|DAYTON|h1 e x 13
+PRIVATE ROAD 30013|DAYTON|17s 1 1 1 1 1 1 1 1 1
+PRIVATE ROAD 301101|DAYTON|2gt
+PRIVATE ROAD 301101 N|DAYTON|34d 4s 14 s 17 f 17 58 12 18
+PRIVATE ROAD 3017 1|DAYTON|3a zv
+PRIVATE ROAD 301702|DAYTON|12s
+PRIVATE ROAD 4003|DAYTON|w 22
+PRIVATE ROAD 4004|DAYTON|c
+PRIVATE ROAD 40101|DAYTON|4q 1k y
+PRIVATE ROAD 4019A|DAYTON|a d n 8 g j 9 e 18
+PRIVATE ROAD 4023A|DAYTON|4d 1f 8l 12 5 e b 5
+PRIVATE ROAD 4024|DAYTON|l 2 g g 5 7
+PRIVATE ROAD 4025|DAYTON|k j 8
+PRIVATE ROAD 4026|DAYTON|m h o 9
+PRIVATE ROAD 4027|DAYTON|p
+PRIVATE ROAD 4028|DAYTON|12 2 9 v
+PRIVATE ROAD 40401|DAYTON|3d b u
+PRIVATE ROAD 442|DAYTON|k 5e 2e 30 a 1y 1a 1s k a q 5w 2c vi 2j 2t 3r 2k 18 2m m 2 i 2 s o o 16 5c 9 1j 50 e 2 4 2 4 1a e 18 u k q 6i
+PRIVATE ROAD 44201|DAYTON|3f 12 10 12 y y y w y 16 y 10 y w 12 w 10 12 1k w y
+PRIVATE ROAD 4421|DAYTON|v 2 p e 1 7 1 y 6 k 14 7 1 o s 22 1y 7 27
+PRIVATE ROAD 4422|DAYTON|1e d f 9 9 7 2 4 3 8 f s a g 6 1k k 11 6 8 i d o f a k 1 1e d 2 1 i 2 2 2 c 6 c 2 4 c e a 1 d
+PRIVATE ROAD 4423|DAYTON|lm g 10 5
+PRIVATE ROAD 4435|DAYTON|f u 4 8 j q 16
+PRIVATE ROAD 4436|DAYTON|1 a 1 5 3 4 1e x 3 d 1a
+PRIVATE ROAD 4437|DAYTON|1b 9 1 l c a 7 8 2 3 1 4 a h b 1 11 1i 2 3
+PRIVATE ROAD 4438|DAYTON|a d 1j b 7 i 5 1j 1c s f 2
+PRIVATE ROAD 4444 N|DAYTON|e v 15
+PRIVATE ROAD 4444 S|DAYTON|14 t
+PRIVATE ROAD 4501|DAYTON|k o m 2 f 2 r 1 7 k n 9 1 b 1m 11 v
+PRIVATE ROAD 4504|DAYTON|11 7 1g 2 2i e
+PRIVATE ROAD 456|DAYTON|y 15 9 q 2 h g 1 11 b 1i m 1
+PRIVATE ROAD 4601|DAYTON|1o 1g q
+PRIVATE ROAD 4602|DAYTON|11 i 1x 7
+PRIVATE ROAD 47201|DAYTON|4r o 4
+PRIVATE ROAD 478|DAYTON|2s 4 1 3 1 z 29
+PRIVATE ROAD 480 01|DAYTON|u 1e
+PRIVATE ROAD 480 02|DAYTON|1t
+PRIVATE ROAD 4802A|DAYTON|3r 4t 10 2e 4 6 a a a
+PRIVATE ROAD 48601|DAYTON|73 1w 24
+PRIVATE ROAD 48602|DAYTON|4u
+PRIVATE ROAD 48603|DAYTON|123
+PRIVATE ROAD 48604|DAYTON|3m 6 a 4
+PRIVATE ROAD 486A|DAYTON|6d 4h 9
+PRIVATE ROAD 48730|DAYTON|j 8 a 1 1 4c 6 8 7 9
+PRIVATE ROAD 4874|DAYTON|j 2 9 10 1 3e a 2
+PRIVATE ROAD 488|DAYTON|u 1k 26 6a
+PRIVATE ROAD 48801|DAYTON|6y
+PRIVATE ROAD 489|DAYTON|11 40 8 2 8 c w 10 27 f 4 2j 1e 17 e 2i u
+PRIVATE ROAD 489 05|DAYTON|32 7 d
+PRIVATE ROAD 489 1|DAYTON|1n x 1z 3
+PRIVATE ROAD 489 2|DAYTON|s a v k 1 5 f 1 1j 5 g i k 9 t p l k b 9 k k d 7 l
+PRIVATE ROAD 489 3|DAYTON|18 b y e
+PRIVATE ROAD 489052|DAYTON|cf w
+PRIVATE ROAD 489301|DAYTON|t9 14 12
+PRIVATE ROAD 48931|DAYTON|1b 3o a
+PRIVATE ROAD 489401|DAYTON|1o y 17 1k
+PRIVATE ROAD 4894B|DAYTON|22 3 h 3 h 3 h 3 h 1 9 1
+PRIVATE ROAD 489A|DAYTON|43
+PRIVATE ROAD 491 1|DAYTON|ec 2u 1a 3y m 4 a a 5 5
+PRIVATE ROAD 492 1|DAYTON|l4 mi
+PRIVATE ROAD 601 1|DAYTON|pa k 1c
+PRIVATE ROAD 60111|DAYTON|2u 16 16 1g w
+PRIVATE ROAD 60112|DAYTON|84 q 2a
+PRIVATE ROAD 602601|DAYTON|16 n f 5 7 i 1 a t 1 3
+PRIVATE ROAD 60271|DAYTON|1b 8 1w y y y 2u
+PRIVATE ROAD 6029|DAYTON|2v 1c 2 k g c d
+PRIVATE ROAD 602A|DAYTON|76
+PRIVATE ROAD 60301|DAYTON|3v 8 2f a a a
+PRIVATE ROAD 6039|DAYTON|2e 8e
+PRIVATE ROAD 604 01|DAYTON|8o q 6
+PRIVATE ROAD 60402|DAYTON|4o 8 6
+PRIVATE ROAD 60403|DAYTON|5h h 1j
+PRIVATE ROAD 60405|DAYTON|9o
+PRIVATE ROAD 60406|DAYTON|m8 w
+PRIVATE ROAD 604101|DAYTON|j3 19
+PRIVATE ROAD 604102|DAYTON|5d 1e 2g
+PRIVATE ROAD 6041A|DAYTON|55 u
+PRIVATE ROAD 6042 01|DAYTON|5k 3c
+PRIVATE ROAD 60422|DAYTON|oz c 2 2 46 14
+PRIVATE ROAD 604A|DAYTON|eb z
+PRIVATE ROAD 605001|DAYTON|3f c e
+PRIVATE ROAD 60502|DAYTON|4v a 22 14 14 16 12 16
+PRIVATE ROAD 6057|DAYTON|1o d 1d 1a s m 2s 2
+PRIVATE ROAD 6059|DAYTON|12 10 40 m
+PRIVATE ROAD 6063|DAYTON|y c 1o 6 12 n
+PRIVATE ROAD 6065|DAYTON|w 5 f 7 e m 2 1 c 1 n b l
+PRIVATE ROAD 6068|DAYTON|v m
+PRIVATE ROAD 6081|DAYTON|b 7 c u 1 2 m i c
+PRIVATE ROAD 61002|DAYTON|t3 54 s
+PRIVATE ROAD 6101|DAYTON|1n v 14 5 f 5 k k k
+PRIVATE ROAD 6113|DAYTON|u c
+PRIVATE ROAD 6114|DAYTON|33 2c 34 q
+PRIVATE ROAD 6115|DAYTON|29 1x 1 f v a 7 2
+PRIVATE ROAD 612 01|DAYTON|p u 5 4 1 3 6 x
+PRIVATE ROAD 61501|DAYTON|ar 3
+PRIVATE ROAD 615G|DAYTON|j u d h 1o 14 1o 1n 1 t v j 15 3 1l
+PRIVATE ROAD 635|DAYTON|3t 5 12 q q f h w n b p j 1h r 9 20 7x
+PRIVATE ROAD 6350 N|DAYTON|2j 9 1r l 10 i j e
+PRIVATE ROAD 6350 S|DAYTON|27 1a 1a 19 1 1z 4r 1j 3r 1a 2z 1c
+PRIVATE ROAD 6351|DAYTON|1z d 1n 1d b
+PRIVATE ROAD 6352|DAYTON|y 9 r b p 9
+PRIVATE ROAD 6353|DAYTON|s 3 x 3 x 3 x 3 x 3 x 3 a 3
+PRIVATE ROAD 63902|DAYTON|3j o m
+PRIVATE ROAD 64101|DAYTON|1m q r h 6 h k g
+PRIVATE ROAD 643A|DAYTON|57 2o u 3q 27 p 2m
+PRIVATE ROAD 6441|DAYTON|2f 18 o
+PRIVATE ROAD 6442|DAYTON|1b 17 b 24 f 1 b t f 1e 47 8t 2
+PRIVATE ROAD 6443|DAYTON|12
+PRIVATE ROAD 6444|DAYTON|o 1 f u w 13 7 g 15 26 k 16 u 3
+PRIVATE ROAD 6445|DAYTON|1o 1a t h
+PRIVATE ROAD 6446|DAYTON|c 3 4 g 12 10 1u 1w 1c u w 2u a u
+PRIVATE ROAD 6447|DAYTON|2y 2 e 1 2j 1g
+PRIVATE ROAD 6448|DAYTON|1m i 1a
+PRIVATE ROAD 6449|DAYTON|1b g q 1 5 a 3
+PRIVATE ROAD 6450|DAYTON|1h 1u 3 1 t k q
+PRIVATE ROAD 6480|DAYTON|4k 1 y
+PRIVATE ROAD 651|DAYTON|f 1i z 6 f 1g 2b 8 1
+PRIVATE ROAD 661201|DAYTON|1z 38 1m e
+PRIVATE ROAD 67601|DAYTON|o s s
+PRIVATE ROAD 67602|DAYTON|4o c
+PRIVATE ROAD 67603|DAYTON|6l 5 1o b c5
+PRIVATE ROAD 67604|DAYTON|6p c 5 a 8 1h 1
+PRIVATE ROAD 67605|DAYTON|78 72 4 8
+PRIVATE ROAD 6761|DAYTON|3a 16 y w
+PRIVATE ROAD 67701|DAYTON|5i q 3w
+PRIVATE ROAD 67702|DAYTON|39 1 9 1 b 1 f 1
+PRIVATE ROAD 683|DAYTON|7d1 2 2 2 2 1
+PRIVATE ROAD 684|DAYTON|v a b 11 h 1o x t 28 2 b a k j j z 19 1r 1t 1b 2 l 1 4g 1o 29
+PRIVATE ROAD 685001|DAYTON|11 k 2
+PRIVATE ROAD 686001|DAYTON|4x bq
+PRIVATE ROAD 68601|DAYTON|3f k 4e g
+PRIVATE ROAD 688101 S|DAYTON|3x 1m
+PRIVATE ROAD 688102|DAYTON|4p a 1e u
+PRIVATE ROAD TO WATER TOWER|DAYTON|2d 14
+PRUETT BEND CT|DAYTON|b 9 1 a a a a
+PRUITT|DAYTON|xd 4 2q 2
+PURSLN RD|DAYTON|15
+QUARTZ LN|DAYTON|9ki 1 3 1 3 1 3 1 2f 1 3 1 3 1 3 1 4
+QUEENS CT|DAYTON|n 1 2 1 1
+QUEENS GARDEN TRL|DAYTON|2p1 8 7 1 7 1 7 3 7 1 7 1 7 3 5 3 5 1 9 1 7 3 3 7 a a
+QUIET SPRINGS AVE|DAYTON|1b8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2
+RAMSEY RD|DAYTON|h3n 6 6k a a a a a a a a a a a 2d
+RANCH CROSSING TRL|DAYTON|57
+RANCHWOOD LN|DAYTON|c 2 1 1 2 g 1 2 1 1 2
+RASPBERRY WILDFLOWER DR|DAYTON|1qf 1 4 3 1 1 2 5 3 1 3 1 3 1 3 1 3 1 3 1 3 1
+REBEL RD|DAYTON|aci 4 2o q 4 1u 3 5 e
+RED BLOOM CIR|DAYTON|af2 1 3 1 3 1 3 1 3 1
+RED OAK DR|DAYTON|3e
+REDWOOD LN|DAYTON|1fm 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2
+REEVES BROOK TRL|DAYTON|1bu 4 4 3 1 3 1 3 1 3 1 3 4 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4
+REEVES CEMETERY RD|DAYTON|a7k 4 4 2 2
+REMYS LANDING LN|DAYTON|1rx 1 3 1 3 1 3 1 7 1 3 1 3 1 3 1 3 1 3 1 3 1 3 4
+RENE|DAYTON|5 a 1 f b 3 1e g l
+RIPKOWSKI DR|DAYTON|dx 2 2 2 2 2 2 2 2 2 2 2
+RIVER DR|DAYTON|c 8 2s
+RIVER OAKS|DAYTON|1 1 1 2 1 1 5 1 1 1 1 1 1 3 1 1 1 1 1 4 1 2 3 4
+RIVER RANCH BLVD|DAYTON|3z 1p 3 5a 3 f 1 6h 1q 13 5 pf
+RIVER RD|DAYTON|39 7q 2q
+RIVER RUN TRL|DAYTON|bl
+RIVER SCENE TRL|DAYTON|18i 4 4 4 3 1 3 1 3 1 3 1 8 3 1 3 1 3 1 3 1 3 1 4 4 4 4 4 8 4 4 4 4 4 4
+RIVER VIEW DR|DAYTON|14 a s 21 r g 6e a
+ROAD 2327A|DAYTON|o 1j 5 2k a
+ROAD 300|DAYTON|1d 4r a4
+ROAD 3011B|DAYTON|3k 2q k
+ROAD 3011C|DAYTON|4v 3j u
+ROAD 3011D|DAYTON|32 44
+ROAD 3017B|DAYTON|28 3r 1j 1 a
+ROAD 3018|DAYTON|6q 9 22 4p
+ROAD 302|DAYTON|p n 3 11 1 x 11
+ROAD 48619|DAYTON|14 k a a ab 5 7 5 3 1 3 1 3 1 4 4 4 4
+ROAD 48620|DAYTON|2j 1 h 1 9 1 9 1
+ROAD 48622|DAYTON|47 a 1 9 1 9 1 9
+ROAD 48624|DAYTON|5m 9 1 9 1 9 1
+ROAD 48626|DAYTON|6z 1 9 1 9 1 9 1
+ROAD 632|DAYTON|15o 5 5 5 5 5 5 5 5 5 5 5 5 5 5 p a
+ROAD 6324|DAYTON|us a a 5 5 5 5 5 5 5 1b 5 5 5 5 5 5
+ROAD 6325|DAYTON|rs 9 1 9 1 9 1 9 a
+ROAD 660|DAYTON|d 1 l 1 l 3 j 5 h 3 j l 1 l 1 l 1 l 1 l 1 m 7 f 7 f 9 d 9 d 7 g 7 d 9 b b d 9 b b b b b b b b b b b b b b b b b b b b b g 3 j 3 j 3 j 3 j 3 j 2 1 j 3 j 3 j 3 j 3 j 3 j 3 j 3 j 3 j 3 1z j 3 j 3 j 3 j 3 j 3 j b b p 5 l4 1 8 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9 3
+ROAD 66112|DAYTON|xc 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 2gl 2 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+ROAD 66113|DAYTON|10z 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66114|DAYTON|14m 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66115|DAYTON|18l 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66116|DAYTON|1dh j 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66117|DAYTON|1jv 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 o 6 6
+ROAD 66118|DAYTON|1b8 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66119|DAYTON|15o 5 1 5 1 5 1 5 1 5 1 5
+ROAD 66122|DAYTON|1d3 6 6 6 6 6 6 6 6 6 i 6 6 1d 5 1 5 1 5 1 5 1 5 1 1wn 4 4 4 4 4 4 4 4 4 4 4
+ROAD 66123|DAYTON|2du a 2 2 2 2 2 2
+ROAD 66124|DAYTON|2c2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 2 1 2 3 2 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 pd 4 4 4 4 4 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 1 i 1 5 1 4 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 1 5 6 6 1 5 1 5 1 5 6
+ROAD 66125|DAYTON|2ei 6 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 4 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ROAD 66126|DAYTON|38p 1 2 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 g 1 4 1 6 1 5 1 5 1 5 6 1 5 6 6
+ROAD 66128|DAYTON|14x 4 26g 1 2 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 3 1 4 4
+ROBBINS RD|DAYTON|bn u
+ROCKY BRAZOS DR|DAYTON|3t
+ROLKE RD|DAYTON|25 1m 49 d z 4l n7 1s 2s 1f
+ROSEMARY RISE LN|DAYTON|1up 4 1 3 1 3 1 3 1 3 1 3 1 3 1 7 1 3 1 3 1 3 1 3 1
+ROSEWOOD ST|DAYTON|2w 1 1 1 2 1 1 2 2i 2z 2m 2 5e 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ROSILLO DR|DAYTON|55 4 4 4 4 1 4 4 4 4 3 1 3 1 3 1 3 1 3 1 3 4 4 4 4 4
+ROSS|DAYTON|dy 1 1 1 1 2 1 1 1 2i 2 2 2 2 2k 2
+ROTARY|DAYTON|j 1k o
+ROWYNS POINT LN|DAYTON|2pd 4 3 5 5 5 3 5 3 5 3 5 3 5 5 5 3 5 7 1 6
+RYAN DR|DAYTON|2s 1 1 1 1 1 1 1 1 1 1
+S CHURCH ST|DAYTON|5n 2 2 1 4 2 2e 4 1 1 1 1 1 3 2h 1 1 2q 1 2 2 2 3 2i 1 3 1 2n 2 1 2
+S CLEVELAND ST|DAYTON|2y 2n 2 c 2e 1 2r 2 2q 2s 1 1 2 4 2 2j 2r 3 2t
+S COLBERT ST|DAYTON|5d 2 2 2 9 2 2 j 1z 2 5j 2 1 1 4 9 29 2s 2 2p 3 2 1 1 1 1 1 2 2 2h 5q
+S GOODYEAR RD|DAYTON|afs 22 1 3 c 7 5 1 1x 5 1 7 1 1 4 2e 1 2 2 2 2j 2
+S MAIN ST|DAYTON|2u 8 3 2j 5 1 1 2i 1 1 6 2k 4 2 2j 3 1 1 2 2 5 2k 1 1 1 1 1
+S OAKHURST DR|DAYTON|rt 1 3 1 3 1 3 1 3 1 3 1 3 1 4
+S POST OAK CIR|DAYTON|1p5 4 4 4 4 4
+S PRAIRIE ST|DAYTON|2w 4
+S RIVERSIDE CIR|DAYTON|1it 4 1 3 1 3 1 3 1 3 4 4
+S SHEPARD DR|DAYTON|11a 4 4 b 1 3 1 3 1 4
+S WINFREE ST|DAYTON|2v 4 2 2m 4 3 2 2h 1 1 1 2 2n 1 3 1 2n 2 2 2 2 2 2i 3 1 2o 3 2 2 2u 2r 2k 2 2 2 6 2 5g 2k 2 2y
+SABINAL LN|DAYTON|2j 1 2 1 3 1 3 1 3 1 3 1 4 3 1
+SACRED OAKS DR|DAYTON|afa 1 3 1 3 1 3 1 3 1 3 1 1z 4 4 4
+SALADO TRL|DAYTON|dx a a a a a a a a a a 1e a a
+SAM DR|DAYTON|2u 1 2 1 1 1
+SAMUEL RIDGE DR|DAYTON|dy 4 4 4 4 4 4 4 6n
+SAN BERNARD WAY|DAYTON|7d 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 2 1 3 1 3 1 3 1 3 4 4 4 4 4 4 c 2 4 4 4 4 4 4 4 2 4 4 4
+SAN FELIPE DR|DAYTON|go 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+SAN JACINTO TRL|DAYTON|go 1 3 1 3 1 3 1 3 1
+SAN MARCOS TRL|DAYTON|5l 1 2 1 3 1 2 1 3 1 3 1 3 1 3 4 a 3 1 4 3 1 3 1 3 1 4 5 4 1 2 1 3 1 3 1 3 5v 6 6 1 5 1 5 1 5 7 6 6 6 6 6 1 4 6 6 6 6 6
+SAN SABA TRL|DAYTON|11
+SANDSTONE CIR|DAYTON|9c6 1 3 1 3 1 3 1 3 1 3 4
+SAWMILL RD|DAYTON|af 7k e 2 o 24 8 a 1j 3j k u q 2 at k k u 3c k x 1 1 1 1v 7 2n 4a 2q 2 4 2
+SCOUT FALLS LN|DAYTON|2s3 4 8 8 7 1 7 1 8 1 7 1 7 1 7 3 b 8 4 4
+SEABERG INDUSTRIAL RD|DAYTON|g 1s 1m a a 16
+SEEKAMP|DAYTON|5k 2u 1 1 2 2 3 2i 3 4
+SENTINEAL MEADOWS LN|DAYTON|2bd 1 6 1 b 1 b 1 a 1 b 1 b 1 x 1 b 1 b 1 9 3 9 3 7 5 7 c c
+SESAME VILLAGE LN|DAYTON|2mm 6 6 1 7 1 6 1 5 1 7 1 5 1 l 3 5 3 7 1 8 1 5
+SEVEN BRIDGES TRL|DAYTON|51
+SHADY LN|DAYTON|9vn 4 3 4 1 3 1 2b 1 4 3 4 1 3 1 3 28 1 3 1 3 1 4 3 2c 4 5 1 2 1 4 2c 4 4 2k 3 1 4 4 4 4 28 3 1 1 2 1 4
+SHANKS ST|DAYTON|rz 2 aw 2s
+SHERWOOD DR|DAYTON|3 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2
+SIZEMORE LN|DAYTON|z k 7 3v 2
+SKYLARK|DAYTON|1 1 1 2 1 1 1 1 1 7 1 1 1 1 1 1
+SKYLINE PARK|DAYTON|2m0 6 4 a 4 4 8
+SLOVER DR|DAYTON|1 1 1 2 2 1 1 1 1 1 1
+SMESNY RD|DAYTON|89
+SMITH ST|DAYTON|b5 2u 2 1 9
+SMYKAL RD|DAYTON|x 5m s
+SONNY DAMEK|DAYTON|4z 10 1c
+SPRING MIST DR|DAYTON|afa 1 3 1 3 1 3 1 3 1 3 1
+ST AUGUSTINE DR|DAYTON|913 4 4 4 4 4 4 4 20 4 4 4 4 4 4 24 4 4 4
+ST HIGHWAY 146 S|DAYTON|4 o e 1v k 1a t 4 2 i 16 v 2 5 2 2r f 26 q f 1l 21 2 p 1 2 13 1w m 1w 27 i 3 a s 1q 5 2n 1a 1i o 2 3 1a 12 k 66 a 14 2 12 1j 9 g 3e 8o 5 1f 2y a 2 5b 2 2h gy fb 1mv 4 1 1h 6 y g m 19 2 v 2 4f 2 a4 2 7a vj 51 7 4 96 ci 8 7x 2s 2 w 6 o 10 22 on 6 5x a 46 a jv 3w 1w gq a 2 8 6 4 a 32 4 6 a u 2w 28 4 4 bm u a 4j 9y 26 2 2 6d 44 1 2c 1n 14 2 8 q p
+ST HIGHWAY 321|DAYTON|u w 11 1g 5t w q 3an 5w ad 1 78 8k f7 e 20 1q 1o 2 1e 2s 5i e 2i m 2 e i s 6 i 23 22 2 2f 1u c 16 s a 1k 2 10 1u q 2 2 2 2 2k 8 5 7 1s u w 2 1e 4 2 2 2s 2 6 2 c k 12 i 2a o o k 4 3z 25 i 7 v 33 d 1e 1c 2a 14 14 55 i 18 10 1z 6t 1k 2 z 16 10 2 k 24 7 k b 16 2r 1g t 3 b q 13 d 3 r 2 3 f f 13 3 s p 23 7 1y o 1p 5 5 1a h 1k 1d 1 t l n g 4 1 9 p 75 1y 1n 1 1 3 9 8 3 1a 2 2 2 aq 5a 25 e rs 14 5n 43 41 6a 2d 5r i g 9 5 a 1gy e2 k 3e a nm
+ST HIGHWAY 99|DAYTON|a87
+STAGECOACH DR|DAYTON|jh 4 1 3 1 3 1 3 1 3 1 7 1 3 1 3 1 3 1 3 1 3 1 3 4
+STANLEY PARK DR|DAYTON|2i3 4 3 7 3 7 3 7 3 7 3 7 3 7 1 9 1 7 3 9 1 p 1 9 1 a 3 5 3 5 3 7 3 5 5 5 3 5 1 4 4
+STERLING ST|DAYTON|2s 6 2 2 9
+STEVENS|DAYTON|2v 2 4 2 1 1 2g 1 1 1 2 1
+STOESSER RD|DAYTON|1j g m 1 a j 6 r t v n 29 2 u e
+STONE ST|DAYTON|8e 2 2 1 2 1 5
+STONEY POINT LN|DAYTON|m8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2
+SUMMER WINDS DR|DAYTON|afa 1 3 1 3 1 3 1 3 1 3 1
+SUNFLOWER VINES DR|DAYTON|31p 6 6 1 9 1 9 1 8 3
+SUNSET CT|DAYTON|dx 1 3 1 3 1 3 1 3 1 3 1
+SUNSET HEIGHTS|DAYTON|1p 7 x 4 1 1 1 3 2i 1 2 1 1 1 1 2 1 1 1 7
+SUSAN|DAYTON|rw 1 1 1 1 1 2k 2 1 1 1 2 2l 1 3 1
+SUTTON VALLEY LN|DAYTON|2nn 1 9 1 6 4 4 6 a
+SWEET JARVIL RD|DAYTON|2z
+TANNER VISTA CT|DAYTON|2t 1 3 1 3 1 3 1
+TAYLOR LN|DAYTON|a 5 5 5 5 5 5
+TEXACO RD|DAYTON|1e1 2s
+THICKETS GROVE DR|DAYTON|1w 4 4 4 4 4 4 8 a a a a a a a 1 9 1 9 1 9 1 9 1 9
+TIMBER HEIGHTS DR|DAYTON|kv 4 1 3 1 4 3 1 3 1 3 1 3 1 3 1 3 1 3 4 4 4 4 8 4 4 4 4 4 4 4 4
+TIMBER RIDGE DR|DAYTON|9vq 1 8 3 5 2b 5 b 1 2b 9 3 1 b 1 c c b 1 10 b 1 b 1 b 1 1r 1 n 1 b 1 1r 1 b 1 b 1 c 2 a
+TIMBERLAND DR|DAYTON|57
+TIMBERLAND RANCH RD|DAYTON|8w 1e n
+TIMBERLANE|DAYTON|1 1 1 1 1 1 1 1 1 1 4 1
+TIMMONS LN|DAYTON|m8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1
+TORINO DR|DAYTON|a6q 4 1 3 1
+TRACIE DR|DAYTON|2p 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+TRACY RD|DAYTON|45 1u k
+TRAILBLAZER VIEW DR|DAYTON|2d5 a 6 1 9 1 8 1 a 1 8 1 9 1 a 1 r 5 5 5 5 7 3 9 1 a 8 6 4
+TRAM RD|DAYTON|2t 2s 1 2 2 f 2r 5 5 m k u 5k
+TREELINE RD|DAYTON|fu 1e 1i
+TRINITY RD|DAYTON|3j 4 3 3y x 1 1 1o 8 2k 8
+TUCKER LN|DAYTON|1 1 2 3
+TURTLE CREEK DR|DAYTON|bp 4 4 1 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 4 4 4 4 4 4 4 4 4 6
+TWIN CEDAR DR|DAYTON|40j c c c 1r 1 b 1 c
+TWIN LEAF RD|DAYTON|4c 3e
+US 90 E|DAYTON|2t 1 2 4 1 2r 2k 5 1 2p 3 1 2p 2s 1 5f
+US 90 W|DAYTON|1y 3n 3 3 3 r 1t 2r 1 1 2 2p 2 2v 2p 3 1 1t r 2 9 9 e6 2c 9b 2 1y iq ze 3f fb 2 h4 64 eq s 1a 10 c 6 xe 2 2 2 1tc 3s
+VALLEY RANCH TRL|DAYTON|32 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 a
+VICKERY LN|DAYTON|b5 4 4 4
+VICTORY WAY|DAYTON|a6u 4 4 4 4 4 4 4 4 4 4 4
+VILLAGE CIRCLE DR|DAYTON|a9q 1 3 1 3 1 3
+W AUSTIN ST|DAYTON|2u 5 3 2
+W BARROW ST|DAYTON|2t 1 1 3 2 2l 3 1 1 1 3 1 3
+W CAPE CREEK DR|DAYTON|1hm 4 4 4 4 4 8 3 1 3 1 3 1 4 4
+W CLAYTON ST|DAYTON|2s 2 1 1 2 1 1 1 86 5 5e 3 2 2x 2 2e 4 2p 5 1 1 1 2o 4 2k 5 3 1 2j 3 1 1 2m 47
+W HOUSTON|DAYTON|bg 2i 5j
+W HOUSTON AVE|DAYTON|2t 6 2 2 2q
+W KAY ST|DAYTON|30 2l 4 2
+W LAWRENCE|DAYTON|2w
+W LINNEY|DAYTON|2v 2 2r 5i 2 2q 1 2 2 2 2o 3
+W POST OAK CIR|DAYTON|1pt 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 4
+W SHEPARD DR|DAYTON|y6 4 4 4 4 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 o 3 1 3 1 3 1 4 3 1 3 1 3 1 4
+W WARING ST|DAYTON|2z 1 2m 2
+W YOUNG ST|DAYTON|2t 2 4 1 2l 1 1 5 2
+WACO|DAYTON|8m ay 4 2r 2 2l 2 2 5l 2 2 5h 5j 4 4 4 w 1f 5n 2 2 2 4 58 2 2 2 2 2 2 2o
+WATERWAY REACH DR|DAYTON|165 4 1 3 1 3 1 3 1 3 1
+WATKINS WAY|DAYTON|a9i 1 3 1 3 1 3 1
+WAVERLY SPRINGS DR|DAYTON|4t
+WESTPOINTE DR|DAYTON|kq 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+WESTWOOD|DAYTON|1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+WHITE OAK LN|DAYTON|9ne 1 3 1 3 d 8 24 3 4 4 4 2d
+WHITEWING ST|DAYTON|7 2 1 1 1 1 6 1 2k 1 1 3
+WILLOW|DAYTON|f z 4q a
+WILLOW ST|DAYTON|1mg 4 2k 2 2
+WITCHITA TRL|DAYTON|b 4 4 4 4 4 4 4 4 4
+WOODLAND LN|DAYTON|3jw 1 a 3 3 2n 2 2 8 1b 19 2f 7
+WOODOAK DR|DAYTON|dfl 2l 8 1 8
+YOUNGQUIST DR|DAYTON|8c3 4 3 1 3 1 3 4 28 4 4 1 3 1 3 1 3 1 27 1 3 1 3 4 1 3 1 3 1 3 24 4 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1w 4 4 4 2g 4 1 3 1 3 1 3 1 3 1 3 4 4 1w 4 4 8 4 4 24 4 4 4 4 4 4 4 20 1 3 1
+YUPON LN|DAYTON|a6r 2 1
